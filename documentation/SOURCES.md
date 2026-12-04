@@ -1,0 +1,7 @@
+# Source and contribution notes
+
+The methodological direction is human-directed: engine independence, two separate textual populations, preservation, inspectability, descriptive naming and staged qualification. The present prose, worksheet drafts, sample passage and candidate classifications are AI-assisted formulations awaiting editorial review.
+
+Governing reference: [Programming Doctrine, human edition](https://github.com/alia-june/ethical-and-intellectual-theory/blob/main/programming-doctrine/HUMAN_DOCTRINE.md), [machine edition](https://github.com/alia-june/ethical-and-intellectual-theory/blob/main/programming-doctrine/DOCTRINE.json), and [publication and validation limits](https://github.com/alia-june/ethical-and-intellectual-theory/blob/main/programming-doctrine/PUBLICATION_AND_VALIDATION.md). The machine edition was previously inspected with reported Git blob identifier 472014185a5640f996112f7ee6856ef568682718. The public doctrine does not activate a runtime or automatically adopt every proposed formulation.
+
+The measurement definitions are working study conventions based on standard descriptive statistics and linguistic terminology. A fuller bibliographic and terminology review is pending. No external stop list, dictionary or pronunciation corpus is redistributed. The synthetic example was written for this kit; it is not an excerpt from any private project. No independent authorship, originality clearance or license determination is asserted.

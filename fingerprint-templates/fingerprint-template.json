@@ -1,0 +1,24 @@
+{
+  "template_status": "UNREVIEWED",
+  "source_identity": {
+    "evidence_state": "UNREVIEWED"
+  },
+  "profile_identity": {
+    "evidence_state": "UNREVIEWED"
+  },
+  "method_revision": {
+    "evidence_state": "UNREVIEWED"
+  },
+  "lexical_measurements": [],
+  "grammatical_measurements": [],
+  "register_measurements": [],
+  "rhetorical_measurements": [],
+  "cadence_measurements": [],
+  "phonological_measurements": [],
+  "metrical_measurements": [],
+  "structural_measurements": [],
+  "coverage_records": [],
+  "unresolved_findings": [],
+  "validation_records": [],
+  "interpretation_limit": "An empty collection represents no entered measurements; no author identity inference is authorized."
+}

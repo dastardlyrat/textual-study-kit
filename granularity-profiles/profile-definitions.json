@@ -1,0 +1,34 @@
+{
+  "registry_status": "PROPOSED_FORMULATION",
+  "profiles": [
+    {
+      "profile_identifier": "COMPLETE_TEXTUAL_PROFILE",
+      "population_definition": "All admitted textual and structural material under a declared source and tokenization contract."
+    },
+    {
+      "profile_identifier": "LITERARY_PROSE_PROFILE",
+      "population_definition": "Selected literary prose spans, including embedded literary passages, with nonprose and uncertain spans accounted for."
+    }
+  ],
+  "shared_granularity_levels": [
+    "DOCUMENT",
+    "SECTION",
+    "PASSAGE",
+    "PARAGRAPH",
+    "SENTENCE",
+    "CLAUSE",
+    "PHRASE",
+    "WORD_OCCURRENCE",
+    "MORPHEME",
+    "SYLLABLE",
+    "PHONEME",
+    "STRESS_PATTERN",
+    "ORTHOGRAPHIC_CHARACTER"
+  ],
+  "additional_complete_text_levels": [
+    "SYMBOLIC_NOTATION",
+    "OPERATIONAL_CONSTRUCTION"
+  ],
+  "continuity_requirement": "Do not merge disconnected passages into invented continuous text.",
+  "review_requirement": "Selection remains provisional until reviewed."
+}

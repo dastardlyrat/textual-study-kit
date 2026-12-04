@@ -1,0 +1,41 @@
+{
+  "registry_status": "PROPOSED_FORMULATION",
+  "states": [
+    {
+      "state_identifier": "OBSERVED_VALUE",
+      "state_meaning": "A value obtained under the declared measurement method."
+    },
+    {
+      "state_identifier": "UNREVIEWED",
+      "state_meaning": "A candidate or source item has not yet been reviewed."
+    },
+    {
+      "state_identifier": "UNRESOLVED",
+      "state_meaning": "Evidence does not establish the required interpretation or decision."
+    },
+    {
+      "state_identifier": "EVIDENCE_UNAVAILABLE",
+      "state_meaning": "Required evidence is inaccessible or unavailable."
+    },
+    {
+      "state_identifier": "NOT_APPLICABLE",
+      "state_meaning": "The field or method does not apply under its contract."
+    },
+    {
+      "state_identifier": "ANALYSIS_FAILED",
+      "state_meaning": "The attempted analytical operation failed."
+    },
+    {
+      "state_identifier": "OPERATION_REFUSED",
+      "state_meaning": "A required precondition or authority was not established."
+    },
+    {
+      "state_identifier": "PARTIAL_RESULT",
+      "state_meaning": "Some required results remain outstanding."
+    },
+    {
+      "state_identifier": "COMPLETE_RESULT",
+      "state_meaning": "The declared operation requirements are met, not necessarily all linguistic questions."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "registry_status": "PROPOSED_FORMULATION",
+  "classification_scope": "Contextual candidate functions, not an exhaustive stop list.",
+  "candidate_functions": [
+    "DETERMINER",
+    "PRONOUN",
+    "POSSESSIVE",
+    "AUXILIARY",
+    "MODAL_VERB",
+    "PREPOSITION",
+    "COORDINATING_CONJUNCTION",
+    "SUBORDINATING_CONJUNCTION",
+    "NEGATION",
+    "DEGREE_MARKER",
+    "INTERROGATIVE",
+    "DISCOURSE_MARKER",
+    "QUANTIFIER",
+    "DEICTIC_MARKER",
+    "PARTICLE"
+  ],
+  "review_requirement": "Preserve lexical occurrences and distinguish candidate functions from confirmed contextual annotations."
+}
