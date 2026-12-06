@@ -1,0 +1,188 @@
+{
+  "record_kind": "REVIEWED_BASELINE_INVENTORY",
+  "review_date": "2026-12-06",
+  "baseline_commit": "0efb546ca132bb1844dfddfa3bf2dbf7b9ec9e54",
+  "repository_name": "dastardlyrat/textual-study-kit",
+  "record_status": "PRIVATE_PREPARATION",
+  "integrity_method": "Git-reported blob identifiers and lengths at the pinned commit; not independently computed SHA-256 digests.",
+  "self_inclusion": "This record is created after the baseline and is not part of the pinned inventory.",
+  "file_count": 23,
+  "checks": {
+    "json_parse": {
+      "checked": 4,
+      "passed": 4,
+      "native_null_values": 0
+    },
+    "csv_headers": {
+      "checked": 6,
+      "passed": 6,
+      "entered_records": 0,
+      "duplicate_headers": 0,
+      "short_headers": 0
+    },
+    "relative_links": {
+      "checked": 14,
+      "unresolved": 0
+    },
+    "fingerprint_template": {
+      "populated_measurement_arrays": 0
+    },
+    "synthetic_example": {
+      "complete_occurrences": 10,
+      "complete_distinct_forms": 8,
+      "complete_hapax": 7,
+      "complete_type_token_ratio": 0.8,
+      "literary_occurrences": 6,
+      "literary_distinct_forms": 5,
+      "literary_hapax": 4,
+      "literary_type_token_ratio": 0.8333333333333334
+    }
+  },
+  "remaining_gates": [
+    "Editorial and attribution review",
+    "External reference verification",
+    "Owner acceptance of release contents",
+    "Public visibility change"
+  ],
+  "release_authority": "WITHHELD",
+  "files": [
+    {
+      "file_path": "GETTING_STARTED.md",
+      "git_blob_identifier": "8943f92de9b21a0a61ad4ceafba75c5e817f2365",
+      "byte_length": 1473,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "LICENSE.md",
+      "git_blob_identifier": "35245a21c1172c5efa320340a9975c411002dfeb",
+      "byte_length": 2355,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "METHODOLOGY.md",
+      "git_blob_identifier": "402706e49c3f41fdd7cad88ba4f9b39a629ea44c",
+      "byte_length": 2532,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "README.md",
+      "git_blob_identifier": "5bb2ee0ccb796658c15ce84404755218fb62b9b9",
+      "byte_length": 3527,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "classification-registries/analytical-states.json",
+      "git_blob_identifier": "7d87f243fe966af8c099c99248eea735113a3e74",
+      "byte_length": 1321,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "classification-registries/function-word-candidates.json",
+      "git_blob_identifier": "76f660a9be5dd1dd306249ba08a12e194d65961e",
+      "byte_length": 608,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "documentation/PROJECT_CONTRACT.md",
+      "git_blob_identifier": "46a35dc9ed77392797b9fb04d36558af29ba9017",
+      "byte_length": 2974,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "documentation/PUBLICATION_PREPARATION.md",
+      "git_blob_identifier": "f96a92de85d6777cb81563c4ce8b69b3e41f408c",
+      "byte_length": 2776,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "documentation/SOURCES.md",
+      "git_blob_identifier": "91402783edc57be6c30efac0a5a66dbe097392b3",
+      "byte_length": 1475,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "field-guides/lexical-and-grammatical-study.md",
+      "git_blob_identifier": "4d69b14dfce67953c608e0d57046d28e1b311755",
+      "byte_length": 2096,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "field-guides/register-rhetoric-and-rhythm.md",
+      "git_blob_identifier": "022c242296eec1c7304b5c8af6c2c226c80cb58b",
+      "byte_length": 1792,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "fingerprint-templates/fingerprint-template.json",
+      "git_blob_identifier": "6af94c05c46560b9b2f58cbc2dc284be06488770",
+      "byte_length": 697,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "granularity-profiles/profile-definitions.json",
+      "git_blob_identifier": "132f7ace8bae3783911a782bbb44b5bbd583776c",
+      "byte_length": 1020,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "measurement-reference/MEASUREMENTS.md",
+      "git_blob_identifier": "3aab10508c112b9c3e16af7a52f69c71abea0c64",
+      "byte_length": 2574,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "qualification/REVIEW_CHECKLIST.md",
+      "git_blob_identifier": "0a01c673b125be2bc94d20c0b99657c6c05beb8a",
+      "byte_length": 1374,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "study-worksheets/construction-ledger.csv",
+      "git_blob_identifier": "8c326cd4f5af63b8b6f6d8f71ac0102bc8d8a912",
+      "byte_length": 214,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "study-worksheets/evidence-ledger.csv",
+      "git_blob_identifier": "86a3f5109df045f754a6912df7e1f5119311a45a",
+      "byte_length": 183,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "study-worksheets/lexical-compendium.csv",
+      "git_blob_identifier": "533999e24cd797103a921dabc5cc1f2bde21bfb3",
+      "byte_length": 151,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "study-worksheets/measurement-ledger.csv",
+      "git_blob_identifier": "f4fbcfaa6f5ad205ea3c2664813c0c697d33a0a9",
+      "byte_length": 185,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "study-worksheets/occurrence-ledger.csv",
+      "git_blob_identifier": "3717a18836f2afaf6453b75072e0ed35815e7c13",
+      "byte_length": 200,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "study-worksheets/source-inventory.csv",
+      "git_blob_identifier": "9c2019f0514c34b2685512e0efcb34411cc53ae2",
+      "byte_length": 150,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "synthetic-examples/WORKED_STUDY.md",
+      "git_blob_identifier": "3b8dcba610d98c9f3f7961039a5a85d4b1cd09d0",
+      "byte_length": 1636,
+      "release_disposition": "REVIEW_CANDIDATE"
+    },
+    {
+      "file_path": "synthetic-examples/source-passage.txt",
+      "git_blob_identifier": "878ce0e5fbb66195715fb6b03c23e7d3656a8430",
+      "byte_length": 69,
+      "release_disposition": "REVIEW_CANDIDATE"
+    }
+  ]
+}
