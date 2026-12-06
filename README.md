@@ -42,6 +42,7 @@ The complete profile preserves all admitted written and structural material. The
 - [Lexical and grammatical study](field-guides/lexical-and-grammatical-study.md)
 - [Register, rhetoric and rhythm](field-guides/register-rhetoric-and-rhythm.md)
 - [Measurements and limitations](measurement-reference/MEASUREMENTS.md)
+- [Analytical references](documentation/ANALYTICAL_REFERENCES.md)
 - [Worked synthetic study](synthetic-examples/WORKED_STUDY.md)
 - [Qualification checklist](qualification/REVIEW_CHECKLIST.md)
 
@@ -51,7 +52,7 @@ The kit distinguishes source transcription, observation, classification, interpr
 
 The [project contract](documentation/PROJECT_CONTRACT.md) and [source notes](documentation/SOURCES.md) document the methodology and its contribution history. No private source manuscript, populated author-specific profile or third-party dictionary is included in the reviewed baseline.
 
-See [publication preparation](documentation/PUBLICATION_PREPARATION.md) for reviewed evidence and remaining gates. The kit remains independent of Dastardly Rat Workflows, Lexicon Atlas and any analytical runtime.
+See [publication preparation](documentation/PUBLICATION_PREPARATION.md), [reviewed baseline](qualification/REVIEWED_BASELINE.json) and [editorial review](qualification/EDITORIAL_REVIEW_20261206.md) for reviewed evidence and remaining gates. The kit remains independent of Dastardly Rat Workflows, Lexicon Atlas and any analytical runtime.
 
 ## License and permitted use
 
