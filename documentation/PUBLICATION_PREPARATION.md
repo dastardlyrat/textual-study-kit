@@ -28,3 +28,7 @@ The kit is a manual, engine-independent research resource: proposed methodology,
 - Record explicit release acceptance and change visibility only after gates are satisfied.
 
 No language-specific accuracy benchmark, independent acceptance or production qualification is asserted.
+
+## Subsequent licensing disposition — 2026-12-06
+
+Owner direction recorded: private use only, all rights reserved, redistribution permitted for expressly released materials. Textual fingerprints are for private testing of direct derivative works. See [LICENSE.md](../LICENSE.md). The license category is resolved; contribution attribution, editorial review, integrity verification and release acceptance remain outstanding. No unpublished manuscript or populated proprietary fingerprint is admitted solely by the licensing decision.
