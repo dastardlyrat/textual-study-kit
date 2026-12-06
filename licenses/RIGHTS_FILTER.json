@@ -1,8 +1,8 @@
 {
   "record_kind": "EXPLICIT_RIGHTS_FILTER",
   "record_date": "2026-12-06",
-  "baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f",
-  "scope": "Path-specific classification of reviewed baseline; current LICENSE.md and accompanying license texts govern. No newly added file inherits MIT automatically.",
+  "baseline_commit": "b2aa407e1b84695107a30b8b2b0d227074fc151f",
+  "scope": "Explicit file-level rights routing of the listed baseline and identified generated records; the mixed license governs. No unclassified content inherits MIT automatically.",
   "default_disposition": "RIGHTS_UNRESOLVED_WITHHOLD_FROM_PERMISSIVE_GRANT",
   "procedure_license": "MIT",
   "restricted_license": "licenses/RESTRICTED-MATERIALS.md",
@@ -16,7 +16,7 @@
     },
     {
       "file_path": "LICENSE.md",
-      "baseline_git_blob": "35245a21c1172c5efa320340a9975c411002dfeb",
+      "baseline_git_blob": "e6c7bc69805746d183bae9c69de9a1a8b1922eaf",
       "rights_disposition": "LICENSE_ROUTING_NOTICE",
       "basis": "Superseded by the current mixed-license index; historical license is retained."
     },
@@ -28,15 +28,15 @@
     },
     {
       "file_path": "README.md",
-      "baseline_git_blob": "2371658f24732596d30bee1e9e379e646b8f5e86",
+      "baseline_git_blob": "6de18344ddacc6873be88dc3a552686e4c728390",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
     },
     {
       "file_path": "RELEASE_MANIFEST.sha256",
-      "baseline_git_blob": "7357d5e04980d60a27bc519c5553977e90afddf2",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
-      "basis": "No permissive grant inferred; owner-directed restricted license applies to expressly released owner-controlled material."
+      "basis": "Generated integrity record; not a procedure grant."
     },
     {
       "file_path": "classification-registries/analytical-states.json",
@@ -58,7 +58,7 @@
     },
     {
       "file_path": "documentation/PROJECT_CONTRACT.md",
-      "baseline_git_blob": "0baa4ec2aa5937a0ce244250619c223b556d5b6c",
+      "baseline_git_blob": "f0edcebcd620ca939d337d8599b6bb01ed421a93",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
     },
@@ -70,7 +70,7 @@
     },
     {
       "file_path": "documentation/SOURCES.md",
-      "baseline_git_blob": "bcfd398e0e6f39bc472af63a5052f88107d714b9",
+      "baseline_git_blob": "fdd129b4be9bc9f3fe69107fe731c207c9e151b2",
       "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
       "basis": "No permissive grant inferred; owner-directed restricted license applies to expressly released owner-controlled material."
     },
@@ -99,6 +99,24 @@
       "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
     },
     {
+      "file_path": "licenses/MIT.txt",
+      "baseline_git_blob": "8761eb77e3c4be923ff8b6567c8af5341eef7f8c",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "License or third-party notice; reproduce as required by applicable terms, not a new MIT grant."
+    },
+    {
+      "file_path": "licenses/RESTRICTED-MATERIALS.md",
+      "baseline_git_blob": "35245a21c1172c5efa320340a9975c411002dfeb",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "License or third-party notice; reproduce as required by applicable terms, not a new MIT grant."
+    },
+    {
+      "file_path": "licenses/RIGHTS_FILTER.json",
+      "baseline_git_blob": "SELF_REFERENCE_EXCLUDED",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "Machine-readable rights index; no self-referential blob digest."
+    },
+    {
       "file_path": "measurement-reference/MEASUREMENTS.md",
       "baseline_git_blob": "3aab10508c112b9c3e16af7a52f69c71abea0c64",
       "rights_disposition": "MIT_PROCEDURE",
@@ -112,7 +130,7 @@
     },
     {
       "file_path": "qualification/RELEASE_CANDIDATE.md",
-      "baseline_git_blob": "b6bea1fe14f1a120c7b8df3514cefe874e3795ca",
+      "baseline_git_blob": "1443b90ae8d38478e6a08b4fd6b999b8d238575c",
       "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
       "basis": "No permissive grant inferred; owner-directed restricted license applies to expressly released owner-controlled material."
     },
@@ -176,5 +194,6 @@
       "rights_disposition": "RESTRICTED_STUDY_MATERIAL",
       "basis": "Source passage and source-specific worked study; no MIT grant."
     }
-  ]
+  ],
+  "previous_baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f"
 }
