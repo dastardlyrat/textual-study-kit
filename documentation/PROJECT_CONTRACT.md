@@ -2,7 +2,7 @@
 
 ## Scope and authority
 
-This is a private development candidate for a manual textual study kit. The owner-directed [license](../LICENSE.md) permits private use and redistribution of expressly released materials, including private textual fidelity testing of direct derivative works. It does not independently admit private texts or fingerprints to distribution, authorize profiling a person, or activate automatic execution. Admission of particular materials and public release remain separate human decisions.
+This is a private development candidate for a manual textual study kit. The owner-directed [mixed license](../LICENSE.md) permits unrestricted use, modification and distribution of the MIT-licensed procedures and blank templates, subject to MIT notice requirements. The separate restricted-materials license permits private use and redistribution of expressly released protected materials, including private textual fidelity testing of direct derivative works. Neither license independently admits private texts or fingerprints to distribution or activates automatic execution. The kit does not claim person-profiling or author-attribution capability. Admission of particular materials and public release remain separate human decisions.
 
 ## Naming and data
 
