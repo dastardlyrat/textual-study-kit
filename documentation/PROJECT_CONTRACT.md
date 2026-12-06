@@ -2,7 +2,7 @@
 
 ## Scope and authority
 
-This is a private development candidate for a manual textual study kit. It does not authorize publication, reuse of private texts, external transfer, profiling of a person, or automatic execution. License and public release remain separate human decisions.
+This is a private development candidate for a manual textual study kit. The owner-directed [license](../LICENSE.md) permits private use and redistribution of expressly released materials, including private textual fidelity testing of direct derivative works. It does not independently admit private texts or fingerprints to distribution, authorize profiling a person, or activate automatic execution. Admission of particular materials and public release remain separate human decisions.
 
 ## Naming and data
 
