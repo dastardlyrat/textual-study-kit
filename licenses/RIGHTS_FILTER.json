@@ -1,0 +1,180 @@
+{
+  "record_kind": "EXPLICIT_RIGHTS_FILTER",
+  "record_date": "2026-12-06",
+  "baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f",
+  "scope": "Path-specific classification of reviewed baseline; current LICENSE.md and accompanying license texts govern. No newly added file inherits MIT automatically.",
+  "default_disposition": "RIGHTS_UNRESOLVED_WITHHOLD_FROM_PERMISSIVE_GRANT",
+  "procedure_license": "MIT",
+  "restricted_license": "licenses/RESTRICTED-MATERIALS.md",
+  "fingerprint_purpose": "PRIVATE_DIRECT_DERIVATIVE_TESTING",
+  "files": [
+    {
+      "file_path": "GETTING_STARTED.md",
+      "baseline_git_blob": "8943f92de9b21a0a61ad4ceafba75c5e817f2365",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "LICENSE.md",
+      "baseline_git_blob": "35245a21c1172c5efa320340a9975c411002dfeb",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "Superseded by the current mixed-license index; historical license is retained."
+    },
+    {
+      "file_path": "METHODOLOGY.md",
+      "baseline_git_blob": "402706e49c3f41fdd7cad88ba4f9b39a629ea44c",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "README.md",
+      "baseline_git_blob": "2371658f24732596d30bee1e9e379e646b8f5e86",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "RELEASE_MANIFEST.sha256",
+      "baseline_git_blob": "7357d5e04980d60a27bc519c5553977e90afddf2",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "No permissive grant inferred; owner-directed restricted license applies to expressly released owner-controlled material."
+    },
+    {
+      "file_path": "classification-registries/analytical-states.json",
+      "baseline_git_blob": "7d87f243fe966af8c099c99248eea735113a3e74",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "classification-registries/function-word-candidates.json",
+      "baseline_git_blob": "76f660a9be5dd1dd306249ba08a12e194d65961e",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "documentation/ANALYTICAL_REFERENCES.md",
+      "baseline_git_blob": "53e161cc6a3d5ae7b9bc9b89c07697ea8471d68e",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "documentation/PROJECT_CONTRACT.md",
+      "baseline_git_blob": "0baa4ec2aa5937a0ce244250619c223b556d5b6c",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "documentation/PUBLICATION_PREPARATION.md",
+      "baseline_git_blob": "f96a92de85d6777cb81563c4ce8b69b3e41f408c",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "No permissive grant inferred; owner-directed restricted license applies to expressly released owner-controlled material."
+    },
+    {
+      "file_path": "documentation/SOURCES.md",
+      "baseline_git_blob": "bcfd398e0e6f39bc472af63a5052f88107d714b9",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "No permissive grant inferred; owner-directed restricted license applies to expressly released owner-controlled material."
+    },
+    {
+      "file_path": "field-guides/lexical-and-grammatical-study.md",
+      "baseline_git_blob": "4d69b14dfce67953c608e0d57046d28e1b311755",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "field-guides/register-rhetoric-and-rhythm.md",
+      "baseline_git_blob": "022c242296eec1c7304b5c8af6c2c226c80cb58b",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "fingerprint-templates/fingerprint-template.json",
+      "baseline_git_blob": "6af94c05c46560b9b2f58cbc2dc284be06488770",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "granularity-profiles/profile-definitions.json",
+      "baseline_git_blob": "132f7ace8bae3783911a782bbb44b5bbd583776c",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "measurement-reference/MEASUREMENTS.md",
+      "baseline_git_blob": "3aab10508c112b9c3e16af7a52f69c71abea0c64",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "qualification/EDITORIAL_REVIEW_20261206.md",
+      "baseline_git_blob": "da5275d8e6287dfdb20537e4b9a94d7980a9cd9d",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "No permissive grant inferred; owner-directed restricted license applies to expressly released owner-controlled material."
+    },
+    {
+      "file_path": "qualification/RELEASE_CANDIDATE.md",
+      "baseline_git_blob": "b6bea1fe14f1a120c7b8df3514cefe874e3795ca",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "No permissive grant inferred; owner-directed restricted license applies to expressly released owner-controlled material."
+    },
+    {
+      "file_path": "qualification/REVIEWED_BASELINE.json",
+      "baseline_git_blob": "d169cae6cefcb9d7950fd1200ba9dda1a09bed8a",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "No permissive grant inferred; owner-directed restricted license applies to expressly released owner-controlled material."
+    },
+    {
+      "file_path": "qualification/REVIEW_CHECKLIST.md",
+      "baseline_git_blob": "0a01c673b125be2bc94d20c0b99657c6c05beb8a",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "study-worksheets/construction-ledger.csv",
+      "baseline_git_blob": "8c326cd4f5af63b8b6f6d8f71ac0102bc8d8a912",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "study-worksheets/evidence-ledger.csv",
+      "baseline_git_blob": "86a3f5109df045f754a6912df7e1f5119311a45a",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "study-worksheets/lexical-compendium.csv",
+      "baseline_git_blob": "533999e24cd797103a921dabc5cc1f2bde21bfb3",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "study-worksheets/measurement-ledger.csv",
+      "baseline_git_blob": "f4fbcfaa6f5ad205ea3c2664813c0c697d33a0a9",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "study-worksheets/occurrence-ledger.csv",
+      "baseline_git_blob": "3717a18836f2afaf6453b75072e0ed35815e7c13",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "study-worksheets/source-inventory.csv",
+      "baseline_git_blob": "9c2019f0514c34b2685512e0efcb34411cc53ae2",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "synthetic-examples/WORKED_STUDY.md",
+      "baseline_git_blob": "3b8dcba610d98c9f3f7961039a5a85d4b1cd09d0",
+      "rights_disposition": "RESTRICTED_STUDY_MATERIAL",
+      "basis": "Source passage and source-specific worked study; no MIT grant."
+    },
+    {
+      "file_path": "synthetic-examples/source-passage.txt",
+      "baseline_git_blob": "878ce0e5fbb66195715fb6b03c23e7d3656a8430",
+      "rights_disposition": "RESTRICTED_STUDY_MATERIAL",
+      "basis": "Source passage and source-specific worked study; no MIT grant."
+    }
+  ]
+}
