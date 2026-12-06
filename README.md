@@ -56,4 +56,6 @@ See [publication preparation](documentation/PUBLICATION_PREPARATION.md), [review
 
 ## License and permitted use
 
-**All rights reserved — private use, redistribution permitted.** See [LICENSE.md](LICENSE.md). Textual works and study materials are for private use. Textual fingerprints are for private fidelity testing of direct derivative works, not author identification. Redistribution of expressly released materials is permitted under the accompanying notice; unpublished manuscripts and proprietary fingerprint records are not automatically admitted.
+**Procedures and tools: MIT. Creative materials and proprietary fingerprints: all rights reserved.**
+
+General analytical methods, original instruments and blank generic templates are permissively licensed for independent use, modification and redistribution, including commercial use. Protected textual works and source-specific studies remain private-use materials; textual fingerprints are limited to private testing of direct derivatives. Redistribution of expressly released protected materials is permitted on the restricted license's terms. See [license scope](LICENSE.md), [MIT](licenses/MIT.txt), [restricted materials](licenses/RESTRICTED-MATERIALS.md) and [rights filter](licenses/RIGHTS_FILTER.json).
