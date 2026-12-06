@@ -6,7 +6,7 @@ A modular, engine-independent research kit for examining written expression: voc
 
 Use a text editor, paper or an optional spreadsheet. No analytical engine, artificial intelligence, database, network service or executable code is required.
 
-**Status:** Private development — foundation preview candidate. No public release, license selection, production qualification or author-attribution claim is implied.
+**Status:** Private development — foundation preview candidate. No public release, production qualification or author-attribution claim is implied.
 
 ## Two independent study populations
 
@@ -52,3 +52,7 @@ The kit distinguishes source transcription, observation, classification, interpr
 The [project contract](documentation/PROJECT_CONTRACT.md) and [source notes](documentation/SOURCES.md) document the methodology and its contribution history. No private source manuscript, populated author-specific profile or third-party dictionary is included in the reviewed baseline.
 
 See [publication preparation](documentation/PUBLICATION_PREPARATION.md) for reviewed evidence and remaining gates. The kit remains independent of Dastardly Rat Workflows, Lexicon Atlas and any analytical runtime.
+
+## License and permitted use
+
+**All rights reserved — private use, redistribution permitted.** See [LICENSE.md](LICENSE.md). Textual works and study materials are for private use. Textual fingerprints are for private fidelity testing of direct derivative works, not author identification. Redistribution of expressly released materials is permitted under the accompanying notice; unpublished manuscripts and proprietary fingerprint records are not automatically admitted.
