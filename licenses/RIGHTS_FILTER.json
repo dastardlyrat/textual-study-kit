@@ -319,6 +319,42 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Generic streaming procedure or synthetic qualification code; no manuscript-derived materials."
+    },
+    {
+      "file_path": "recovery/forensic-textual-reconstruction-v0.1.0/constructions.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered generic construction procedure; no manuscript data included."
+    },
+    {
+      "file_path": "recovery/forensic-textual-reconstruction-v0.1.0/validate_corpus.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered generic independent validation procedure."
+    },
+    {
+      "file_path": "recovery/forensic-textual-reconstruction-v0.1.0/ARCHIVE_MANIFEST.sha256",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Original archive inventory; not a complete remote directory inventory."
+    },
+    {
+      "file_path": "recovery/forensic-textual-reconstruction-v0.1.0/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Partial recovery disposition."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/ARCHIVE_MANIFEST.sha256",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Original archive inventory; not a complete remote directory inventory."
+    },
+    {
+      "file_path": "recovery/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Recovery and qualification record."
     }
   ],
   "previous_baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f"

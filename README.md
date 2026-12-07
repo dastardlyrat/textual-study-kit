@@ -56,7 +56,7 @@ The complete profile preserves all admitted written and structural material. The
 ### Recovered historical research instruments
 
 - [Standalone textual forensic representation qualification](instruments/textual-representation-qualification/README.md): original CSV reversible mapping, structured-data inventory and JavaScript syntax inspection tools. Historical evidence: eight CSV projections, 155,970 data rows, seven JavaScript files and eleven JSON/JSONL members. Standalone Python adapter: no private archives or external Python packages for CSV header and JSON inventory operations; Streaming CSV and JSON sources up to 250 MB (250,000,000 bytes), with 64 KiB ordinary binary reads; 14/14 tests passed in each Python mode. The 250 MB reader boundary was exercised directly; full-sized end-to-end parser performance is not qualified. Optional JavaScript inspection requires Node.js and TypeScript. The original corpus suite was not rerun.
-- Recovery is in progress for the substantially earlier forensic reconstruction and lexical compendium implementations. The small textual evidence registration candidate is subordinate and does not supersede those implementations.
+- [Historical recovery register](recovery/README.md): all five original predecessor archives recovered and SHA-256 verified; original Python fixture and JavaScript engine/worker tests rerun. Exact historical source transfer is incremental. Archival code is not yet admitted under the standalone 250 MB streaming contract. The small textual evidence registration candidate is subordinate and does not supersede the original implementations.
 
 ## Released Twin Suns research fingerprints
 

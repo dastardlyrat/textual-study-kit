@@ -1,0 +1,28 @@
+# Historical textual recovery — 2026-12-07
+
+All five predecessor ZIPs were recovered from the owner's file library and materialized in a local research environment. Each complete archive SHA-256 matched its historical migration inventory, and all ZIP CRC checks passed. No private corpus or source-specific ledger is admitted by this recovery record.
+
+| Archive | Bytes | SHA-256 | Internal manifest |
+| --- | ---: | --- | --- |
+| forensic-textual-reconstruction-0.1.0-candidate.zip | 17664 | 1c9715418b5d550079a9670767ba0fc303497f1fa8b65b7f161690cd587095ef | 7/7 |
+| lexical-compendium-0.1.0-candidate.zip | 21148 | aa2ccbcc5671e9c378739b86ff4570e10fa9cc9b11d2ac9f0aa5e31543731117 | 13/13 |
+| Twin-Suns-Textual-Forensics-0.1.0.zip | 10339220 | ecdd2388381d9c794a26642b95d5aca96be02439c33f38ffbc8da45bc14b5ca8 | results 22/22 |
+| Twin-Suns-Dual-Granularity-v0.2.zip | 1627418 | a0be7560608aebaf2da79e0fc288ef97b496e175e9225788a85b0654ad874906 | Not supplied |
+| Twin-Suns-Dual-Granularity-v0.3.zip | 1032689 | 6a1b4dd1c3ac2554a69a0992cbeada4f22602e2031b97e638aca31e339b8d2bb | 13/13 |
+
+Total archive size: 13,038,139 bytes.
+
+## Fresh local qualification
+
+- Original forensic reconstruction fixture suite: three test methods passed in ordinary and optimized Python. An optional TextBlob provider emitted an unclosed-file ResourceWarning in both runs.
+- Original lexical compendium engine/worker suite: seven Node test methods passed. The worker uses a message shim, not a real browser. Browser and hosted-equivalence tests were not rerun.
+- Internal manifest checks: 55 listed members matched across four manifests. The v0.2 archive has no internal manifest; its complete archive digest and ZIP CRC were checked.
+- No new private full-corpus replay was performed in this recovery tranche.
+
+## Remote transfer status
+
+The GitHub host cannot be resolved from the local runtime; the connected repository interface permits incremental text transfer. The original construction and independent corpus validator source files are staged in [forensic reconstruction v0.1.0](forensic-textual-reconstruction-v0.1.0/README.md). Their exact original SHA-256 values were checked before staging. Original manifests are retained as archive inventories, not as claims that all listed files are present remotely. Remaining executable files are recovered locally but not transferred in this tranche.
+
+These files are preserved historical code, not the new standalone streaming contract. The original forensic implementation reads the source as a whole and retains multiple corpus-wide collections; some validation relies on assert. The original lexical browser engine has a 2,000,000-byte input cap and record ceilings. The original construction module modifies output fingerprint JSON and writes construction CSVs. None of those behaviors is silently represented as the approved 250 MB streaming policy.
+
+Next: complete exact transfer of generic code and tests; qualify standalone source ingestion, bounded retained state, output ownership and explicit checks that remain enabled under optimized Python. Keep the original implementations and separate adapters. No Lexicon Atlas integration, private corpus publication or automatic adoption of proposed historical mappings.
