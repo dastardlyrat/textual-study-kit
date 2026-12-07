@@ -30,3 +30,7 @@ Next: complete exact transfer of generic code and tests; qualify standalone sour
 ## Recovery tranche 03 — forensic package transfer complete
 
 All eight original forensic reconstruction archive members have now been transferred byte-exactly. The historical README and manifest have separate archival filenames; the original manifest hashes are unchanged. Fresh local fixture tests: 3/3 ordinary and 3/3 optimized Python, with the previously observed TextBlob resource warning. See [complete historical package](forensic-textual-reconstruction-v0.1.0/README.md). The lexical compendium transfer remains incomplete; its archive is recovered locally. The earlier partial-transfer record above remains historical evidence.
+
+## Recovery tranche 03 continuation — lexical package transfer complete
+
+All fourteen original lexical-compendium archive members now have exact Git blob matches. The original core, registry, worker, browser assets, tests and historical documentation are retained under [lexical-compendium-v0.1.0](lexical-compendium-v0.1.0/README.md). The historical manifest is stored under its archival name. The original navigation patch was preserved but not applied. Fresh local Node.js 22.16.0 tests passed 7/7 (engine and message shim), not real-browser qualification. No new corpus replay or streaming admission. Dual-granularity generic source transfer remains pending.

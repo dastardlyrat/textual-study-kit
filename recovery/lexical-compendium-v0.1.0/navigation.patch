@@ -1,0 +1,7 @@
+--- a/dist/index.html
++++ b/dist/index.html
+@@ -23,3 +23,4 @@
+       <button type="button" data-view="synthesis" aria-pressed="false">Synthesis</button>
++      <a href="./lexical-compendium.html">Lexical Compendium</a>
+     </nav>
+     <form class="search" id="search-form" role="search" autocomplete="off">

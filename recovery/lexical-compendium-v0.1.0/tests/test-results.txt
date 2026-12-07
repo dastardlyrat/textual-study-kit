@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: lossless UTF8 and UTF16 spans
+ok 1 - lossless UTF8 and UTF16 spans
+  ---
+  duration_ms: 14.035922
+  type: 'test'
+  ...
+# Subtest: short forms, overlap, contraction, unknown name
+ok 2 - short forms, overlap, contraction, unknown name
+  ---
+  duration_ms: 1.583202
+  type: 'test'
+  ...
+# Subtest: ARX symbols and link destination kept separate
+ok 3 - ARX symbols and link destination kept separate
+  ---
+  duration_ms: 1.741505
+  type: 'test'
+  ...
+# Subtest: neighbor conservation and concordance
+ok 4 - neighbor conservation and concordance
+  ---
+  duration_ms: 0.484403
+  type: 'test'
+  ...
+# Subtest: limits and malformed inputs
+ok 5 - limits and malformed inputs
+  ---
+  duration_ms: 16.292274
+  type: 'test'
+  ...
+# Subtest: CSV injection guard
+ok 6 - CSV injection guard
+  ---
+  duration_ms: 0.284058
+  type: 'test'
+  ...
+# Subtest: worker acquisition, filtering, concordance, all exports and refusal
+ok 7 - worker acquisition, filtering, concordance, all exports and refusal
+  ---
+  duration_ms: 21.962435
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 128.956277

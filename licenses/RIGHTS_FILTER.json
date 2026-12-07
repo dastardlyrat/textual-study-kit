@@ -391,6 +391,96 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "LICENSE_ROUTING_NOTICE",
       "basis": "Copy of existing MIT license; explicit rights filter governs."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/LEXICAL_COMPENDIUM.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Original historical documentation, integration patch or qualification record; not an authorization to apply the historical Atlas patch."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/dist/lexical-compendium/controller.mjs",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered general procedure or synthetic test; protected source-specific fictional literals, creative material, and third-party material excluded from MIT."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/dist/lexical-compendium/engine.mjs",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered general procedure or synthetic test; protected source-specific fictional literals, creative material, and third-party material excluded from MIT."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/dist/lexical-compendium/lc.css",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered general procedure or synthetic test; protected source-specific fictional literals, creative material, and third-party material excluded from MIT."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/dist/lexical-compendium/markers.mjs",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered general procedure or synthetic test; protected source-specific fictional literals, creative material, and third-party material excluded from MIT."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/dist/lexical-compendium/worker.mjs",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered general procedure or synthetic test; protected source-specific fictional literals, creative material, and third-party material excluded from MIT."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/dist/lexical-compendium.html",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered general procedure or synthetic test; protected source-specific fictional literals, creative material, and third-party material excluded from MIT."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/navigation.patch",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Original historical documentation, integration patch or qualification record; not an authorization to apply the historical Atlas patch."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/tests/browser_smoke.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered general procedure or synthetic test; protected source-specific fictional literals, creative material, and third-party material excluded from MIT."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/tests/compare-baseline.mjs",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered general procedure or synthetic test; protected source-specific fictional literals, creative material, and third-party material excluded from MIT."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/tests/engine.test.mjs",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered general procedure or synthetic test; protected source-specific fictional literals, creative material, and third-party material excluded from MIT."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/tests/test-results.txt",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Original historical documentation, integration patch or qualification record; not an authorization to apply the historical Atlas patch."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/tests/worker.test.mjs",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered general procedure or synthetic test; protected source-specific fictional literals, creative material, and third-party material excluded from MIT."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic independent-use documentation; no protected materials licensed by implication."
+    },
+    {
+      "file_path": "recovery/lexical-compendium-v0.1.0/LICENSE.txt",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "Copy of existing MIT license; explicit rights filter governs."
     }
   ],
   "previous_baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f"
