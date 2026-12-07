@@ -307,6 +307,18 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "LICENSE_ROUTING_NOTICE",
       "basis": "Standalone generic procedure or accompanying license; no manuscript-derived materials."
+    },
+    {
+      "file_path": "instruments/textual-representation-qualification/streaming.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic streaming procedure or synthetic qualification code; no manuscript-derived materials."
+    },
+    {
+      "file_path": "instruments/textual-representation-qualification/test_streaming.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic streaming procedure or synthetic qualification code; no manuscript-derived materials."
     }
   ],
   "previous_baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f"

@@ -5,7 +5,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
-from standalone import header_receipt, structured_receipt, read_bounded, BYTE_LIMIT
+from standalone import header_receipt, structured_receipt, read_mapping, MAPPING_BYTE_LIMIT
 
 SOURCE_BYTES = b'first,second\r\n"sample,word",0\r\n'
 SOURCE_DIGEST = hashlib.sha256(SOURCE_BYTES).hexdigest()
@@ -39,9 +39,9 @@ class StandaloneTests(unittest.TestCase):
     def test_budget(self):
         with tempfile.TemporaryDirectory() as directory:
             source_path = pathlib.Path(directory)/'sample.json'
-            source_path.write_bytes(b' '* (BYTE_LIMIT+1))
+            source_path.write_bytes(b' '* (MAPPING_BYTE_LIMIT+1))
             with self.assertRaises(ValueError):
-                read_bounded(source_path)
+                read_mapping(source_path)
 
     def test_cli_from_other_directory(self):
         script_path = pathlib.Path(__file__).with_name('standalone.py').resolve()
