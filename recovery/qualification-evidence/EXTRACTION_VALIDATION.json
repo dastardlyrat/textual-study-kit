@@ -1,0 +1,14 @@
+{
+  "byte_exact_reconstruction": true,
+  "all_segment_coordinates_contiguous": true,
+  "all_word_source_slices_match": true,
+  "all_lexical_segments_covered": true,
+  "all_words_have_markers": true,
+  "frequency_conservation": true,
+  "neighbor_reciprocity": true,
+  "grammar_ids_unique": true,
+  "grammar_eligible_coverage": true,
+  "rhythm_coverage": true,
+  "sqlite_integrity": true,
+  "source_unchanged": true
+}

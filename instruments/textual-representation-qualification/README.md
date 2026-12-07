@@ -52,3 +52,7 @@ The separate historical migration inventory identifies the following predecessor
 | Twin-Suns-Dual-Granularity-v0.3.zip | 6a1b4dd1c3ac2554a69a0992cbeada4f22602e2031b97e638aca31e339b8d2bb |
 
 The populated structured inventory, JavaScript inventory, table inventory and table round-trip receipts from the supplied archive remain withheld from the public repository because they may contain private corpus-derived names or source-specific evidence. The original archive and its manifest are retained separately. Only the aggregate historical qualification receipt is admitted here. No manuscript, new populated fingerprint, or protected corpus is relicensed. No migration, consumer replacement, or production admission is implied.
+
+## Subsequent historical replay — December 7, 2026
+
+The full original five-archive qualification runner was subsequently executed in ordinary Python with its original source and profile inputs, Node.js 22.16.0 and TypeScript 5.8.3. All five archived result files matched byte for byte. See [historical reproducibility evidence](../../recovery/qualification-evidence/README.md). Earlier limited-qualification statements describe their original tranche, not this subsequent replay. No full inventories are included in the public repository.

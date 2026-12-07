@@ -1,0 +1,96 @@
+{
+  "record_kind": "HISTORICAL_REPRODUCIBILITY_RECEIPT",
+  "record_date": "2026-12-07",
+  "repository_parent": "abe623b16ae8e31a1c489d579a2335c4d96c999d",
+  "authority_effect": "NONE",
+  "qualification_scope": "Exact recovered archive members executed locally, not a remote checkout",
+  "environment": {
+    "python": "3.13.5",
+    "node": "22.16.0",
+    "typescript": "5.8.3",
+    "scikit_learn": "1.8.0",
+    "spacy": "3.8.11",
+    "textblob": "0.19.0",
+    "cmudict": "1.1.3"
+  },
+  "forensic_archive": {
+    "manifest_entries": 22,
+    "manifest_matches": 22,
+    "replay_mode": "ORDINARY_PYTHON",
+    "byte_exact_generated_outputs": [
+      "anchors.csv",
+      "cadence_candidates.csv",
+      "compendium.csv",
+      "construction_occurrences.csv",
+      "construction_profile.csv",
+      "corpus.sqlite",
+      "fingerprint.json",
+      "function_marker_bigrams.csv",
+      "grammar_candidates.csv",
+      "independent_validation.json",
+      "ngrams.csv",
+      "occurrences.csv",
+      "page_stream_statistics.csv",
+      "pronunciation_types.csv",
+      "stop_marker_registry.json",
+      "stop_relations.csv",
+      "stream_windows.csv",
+      "symbols.csv",
+      "validation.json"
+    ],
+    "different_outputs": [],
+    "not_regenerated": [
+      "MANIFEST.sha256",
+      "analysis_report.md",
+      "fixture_tests.txt",
+      "run_log.json"
+    ],
+    "extraction_checks_passed": 12,
+    "independent_original_corpus_validation": {
+      "ordinary_python": 12,
+      "optimized_python": 12,
+      "receipt_matches_archived_bytes": true
+    },
+    "regenerated_corpus_independent_validation": 12
+  },
+  "representation_archive": {
+    "replay_mode": "ORDINARY_PYTHON",
+    "archives_verified": 5,
+    "byte_exact_outputs": [
+      "qualification_receipt.json",
+      "table_roundtrip_receipts.json",
+      "structured_inventory.json",
+      "javascript_inventory.json",
+      "table_inventory.json"
+    ],
+    "table_projection_count": 8,
+    "field_count": 64,
+    "table_record_count": 155970,
+    "javascript_member_count": 7,
+    "structured_member_count": 11,
+    "table_member_count": 22,
+    "positive_controls_passed": 1,
+    "negative_controls_refused": 6
+  },
+  "published_fingerprints": [
+    {
+      "path": "published-fingerprints/twin-suns/forensic-textual-fingerprint-v0.1.0.json",
+      "original_git_blob": "76c9a9992e3d6e56442022d66e63fd504620e02b",
+      "live_match": true
+    },
+    {
+      "path": "published-fingerprints/twin-suns/dual-granularity-v0.3.json",
+      "original_git_blob": "7e235df415025b1ed423fe71d23f262490474e4c",
+      "live_match": true
+    }
+  ],
+  "representation_extract_checks": {
+    "mapping_pairs_digest": "ce59ecf3f44927b9723efc1d8368f4c94eb14afb8f17afd21511bcee00875da7",
+    "contract_sections_digest": "3bc930bd72de3f614852c027a59def1ea39aadc1916402290315e05ebd550c32",
+    "match_previous_staged_extraction_digests": true
+  },
+  "disposition": "HISTORICAL_REPRODUCIBILITY_VERIFIED",
+  "production_status": "NOT_ADMITTED",
+  "standalone_streaming_status": "NOT_QUALIFIED_BY_HISTORICAL_REPLAY",
+  "private_outputs": "WITHHELD"
+}

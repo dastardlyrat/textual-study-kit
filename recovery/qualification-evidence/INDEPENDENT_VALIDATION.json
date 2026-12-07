@@ -1,0 +1,14 @@
+{
+  "source_partition": true,
+  "source_digest": true,
+  "segment_counts": true,
+  "word_segment_bijection": true,
+  "word_annotations": true,
+  "compendium_agreement": true,
+  "occurrence_csv_agreement": true,
+  "neighbor_edges": true,
+  "grammar_count": true,
+  "rhythm_count": true,
+  "stream_count_conservation": true,
+  "sqlite_integrity": true
+}

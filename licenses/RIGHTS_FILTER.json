@@ -607,6 +607,30 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "LICENSE_ROUTING_NOTICE",
       "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/qualification-evidence/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Historical qualification evidence or fresh reproducibility metadata; no new permissive grant over protected material."
+    },
+    {
+      "file_path": "recovery/qualification-evidence/EXTRACTION_VALIDATION.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Historical qualification evidence or fresh reproducibility metadata; no new permissive grant over protected material."
+    },
+    {
+      "file_path": "recovery/qualification-evidence/INDEPENDENT_VALIDATION.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Historical qualification evidence or fresh reproducibility metadata; no new permissive grant over protected material."
+    },
+    {
+      "file_path": "recovery/qualification-evidence/REPRODUCIBILITY_RECEIPT.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Historical qualification evidence or fresh reproducibility metadata; no new permissive grant over protected material."
     }
   ],
   "previous_baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f"
