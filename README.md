@@ -46,6 +46,13 @@ The complete profile preserves all admitted written and structural material. The
 - [Worked synthetic study](synthetic-examples/WORKED_STUDY.md)
 - [Qualification checklist](qualification/REVIEW_CHECKLIST.md)
 
+## Optional executable instruments — research candidates
+
+- [Textual evidence registration v0.1.0](instruments/textual-evidence-v0.1.0/README.md): bounded source registration, exact byte coordinates, dual-population word occurrence accounting and lexical counts, with a standalone Python test harness.
+- The candidate directory preserves the original local package documentation and qualification logs. It is now admitted as a repository research candidate, not a production release.
+- Fresh local requalification on Python 3.13.5: six tests passed in each of normal and optimized modes. The ASCII-only tokenizer is not a general linguistic tokenizer; lossless reconstruction and worksheet adaptation remain pending.
+- The procedural code is MIT; the embedded synthetic source passage in the tests retains its existing restricted rights. See the explicit rights filter.
+
 ## Released Twin Suns research fingerprints
 
 The original research program includes a full forensic textual fingerprint and a separate dual-granularity analysis of the same manuscript edition. Both are available in the [Twin Suns fingerprint collection](published-fingerprints/twin-suns/README.md), under the restricted private-use and redistribution license, not MIT. The complete profile records 77,378 word occurrences and 5,319 lexical forms; the dual profile separately records a provisional 39,368-word literary selection. These are historical research measurements, not fresh runtime qualification.

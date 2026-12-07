@@ -217,6 +217,48 @@
       "baseline_git_blob": "3b8dcba610d98c9f3f7961039a5a85d4b1cd09d0",
       "rights_disposition": "RESTRICTED_STUDY_MATERIAL",
       "basis": "Source passage and source-specific worked study; no MIT grant."
+    },
+    {
+      "file_path": "instruments/textual-evidence-v0.1.0/textual_evidence.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-authorized generic candidate procedure; excludes protected source materials."
+    },
+    {
+      "file_path": "instruments/textual-evidence-v0.1.0/test_textual_evidence.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "MIT for generic test code only; embedded SOURCE_BYTES passage and source-specific measurements retain existing restricted-study-material rights; no MIT grant over those materials."
+    },
+    {
+      "file_path": "instruments/textual-evidence-v0.1.0/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-authorized generic candidate procedure; excludes protected source materials."
+    },
+    {
+      "file_path": "instruments/textual-evidence-v0.1.0/SHA256SUMS",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Original local qualification and integrity evidence; not a new procedure grant."
+    },
+    {
+      "file_path": "instruments/textual-evidence-v0.1.0/qualification-normal.txt",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Original local qualification and integrity evidence; not a new procedure grant."
+    },
+    {
+      "file_path": "instruments/textual-evidence-v0.1.0/qualification-optimized.txt",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Original local qualification and integrity evidence; not a new procedure grant."
+    },
+    {
+      "file_path": "instruments/textual-evidence-v0.1.0/LICENSE.txt",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "Copy of existing MIT license; repository rights filter and mixed-license scope control."
     }
   ],
   "previous_baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f"

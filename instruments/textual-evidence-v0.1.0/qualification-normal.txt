@@ -1,0 +1,11 @@
+test_deterministic_hammer (test_textual_evidence.EvidenceTests.test_deterministic_hammer) ... ok
+test_empty (test_textual_evidence.EvidenceTests.test_empty) ... ok
+test_pinned_study (test_textual_evidence.EvidenceTests.test_pinned_study) ... ok
+test_refusals (test_textual_evidence.EvidenceTests.test_refusals) ... ok
+test_unicode_coordinate (test_textual_evidence.EvidenceTests.test_unicode_coordinate) ... ok
+test_unresolved (test_textual_evidence.EvidenceTests.test_unresolved) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.125s
+
+OK

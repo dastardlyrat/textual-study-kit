@@ -1,0 +1,13 @@
+# Textual evidence registration — candidate 0.1.0
+
+Base: https://github.com/dastardlyrat/textual-study-kit/commit/206b268a3094d434742c3ca9bbeb2bef330ad581
+
+Local additive candidate, not a repository commit or release. No private manuscript or proprietary fingerprint is included. The existing manual foundation remains unchanged.
+
+The instrument accepts immutable UTF-8 source bytes, a complete ordered partition of byte spans with explicit LITERARY_PROSE, NONPROSE or UNRESOLVED classification, and caller-supplied byte and record limits. It returns source SHA-256, length, surface occurrences and byte offsets, population membership, and separate lexical counts. It refuses invalid input, gaps, overlaps, split UTF-8 characters or ASCII words, unknown classifications and budget exhaustion. Input remains the caller's responsibility; the instrument does not store or reconstruct the original bytes, and its evidence record is not a standalone lossless reconstruction. The record budget bounds segment plus occurrence counts, not total serialized bytes, memory or time. Deployment needs further resource qualification.
+
+Tokenization is explicitly contiguous ASCII letters, matching the pinned worked study only; accented words, punctuation, contractions and non-Latin scripts are not linguistically analyzed. No grammatical or stop-word classification is asserted. Literary selection is caller-supplied and unreviewed; unresolved spans remain in complete text but not the literary selection. COMPLETE_RESULT means the declared mechanical operation finished, not that analysis is linguistically complete. Distinct spans are not concatenated for cadence or adjacency.
+
+New record coordinates are half-open byte offsets; this is a candidate contract, not a silent replacement for the existing CSV character-coordinate worksheet. Adaptation remains pending. The generic candidate is intended for the existing MIT procedural scope upon admission. The included synthetic fixture is from the pinned repository; its Git blob identity is checked in the tests. No Twin Suns historical measurement was rerun.
+
+Run `python -m unittest -v` and `python -O -m unittest -v` from this directory. Python 3.13.5: six tests per mode, including twelve refusal subcases and 1,000 deterministic generated inputs per mode checked against an independently formulated ASCII scanner. This is local qualification, not independent organizational review. Next: recover the earlier reconstruction implementation if available, compare contracts, add byte-exact reconstruction and verification, worksheet coordinate adapter, and contextual function-word candidate evidence.
