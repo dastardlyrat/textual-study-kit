@@ -1,0 +1,42 @@
+[
+  {
+    "historical_field": "word_id",
+    "proposed_field": "word_occurrence_identifier"
+  },
+  {
+    "historical_field": "segment_id",
+    "proposed_field": "source_segment_identifier"
+  },
+  {
+    "historical_field": "page",
+    "proposed_field": "source_page_number"
+  },
+  {
+    "historical_field": "line",
+    "proposed_field": "source_line_number"
+  },
+  {
+    "historical_field": "start_char",
+    "proposed_field": "source_character_start"
+  },
+  {
+    "historical_field": "end_char",
+    "proposed_field": "source_character_end"
+  },
+  {
+    "historical_field": "surface",
+    "proposed_field": "surface_word_form"
+  },
+  {
+    "historical_field": "normalized",
+    "proposed_field": "normalized_word_form"
+  },
+  {
+    "historical_field": "branch_status",
+    "proposed_field": "branch_membership_status"
+  },
+  {
+    "historical_field": "candidate_id",
+    "proposed_field": "candidate_span_identifier"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "historical_field": "branch",
+    "proposed_field": "profile_identifier"
+  },
+  {
+    "historical_field": "group",
+    "proposed_field": "source_group_identifier"
+  },
+  {
+    "historical_field": "previous_unit",
+    "proposed_field": "previous_unit_identifier"
+  },
+  {
+    "historical_field": "current_unit",
+    "proposed_field": "current_unit_identifier"
+  },
+  {
+    "historical_field": "prefix_words",
+    "proposed_field": "opening_word_count"
+  },
+  {
+    "historical_field": "prefix",
+    "proposed_field": "opening_word_sequence"
+  },
+  {
+    "historical_field": "status",
+    "proposed_field": "record_status"
+  }
+]

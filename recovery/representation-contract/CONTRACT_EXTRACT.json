@@ -1,0 +1,127 @@
+{
+  "record_kind": "RECOVERED_CONTRACT_EXTRACT",
+  "original_profile_sha256": "cfd9b27c39c88556e5d3e49fd28fe3a618d7ad54791ed3549cd56e48e2556955",
+  "original_profile_status": "PROPOSED_PROJECT_PROFILE",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "extraction_scope": "Six named procedural contracts extracted; source basis, authorization, source-specific counts and other fields omitted. Historical proposals not adopted by this extraction.",
+  "naming_contract": {
+    "minimum_character_count": 5,
+    "counting_rule": "Proposed: count meaningful alphanumeric characters; separators and padding do not satisfy the threshold.",
+    "readability_rule": "Use descriptive function, state and responsibility names.",
+    "preserved_literal_domains": [
+      "Original manuscript words and punctuation",
+      "Externally mandated protocol fields and language syntax",
+      "Historical identifiers in compatibility records",
+      "Numeric and Boolean measurements, including ordinary zero and false",
+      "Source hashes and opaque identities"
+    ],
+    "validation_limit": "Length checks cannot establish human readability; inspect semantics separately. Historical and external names are inventoried, not rewritten."
+  },
+  "sentinel_contract": {
+    "representation_proposal": "Use a tagged state record in fields that admit exceptional state. Keep raw source and ordinary values in separately declared fields. Do not interpret a raw string as a sentinel.",
+    "proposed_state_vocabulary": [
+      "OBSERVED_VALUE",
+      "EVIDENCE_UNAVAILABLE",
+      "CLASSIFICATION_UNRESOLVED",
+      "CLASSIFICATION_NOT_APPLICABLE",
+      "ANALYSIS_NOT_ATTEMPTED",
+      "ANALYSIS_FAILED",
+      "OPERATION_REFUSED",
+      "PARTIAL_RESULT",
+      "RECOVERED_RESULT",
+      "COMPLETE_RESULT"
+    ],
+    "historical_sentinel_vocabulary": [
+      "__NULL_BY_PROXY__",
+      "__NULL_LIKE__",
+      "__ZERO_NON_NULL__",
+      "__MUST_NULL__",
+      "__CANNOT_NULL__"
+    ],
+    "historical_mapping_status": "FIELD_CONTRACT_REQUIRED",
+    "native_null_policy": "Do not introduce native null into new internal profile records; preserve native null only at an expressly mandated external boundary under a reviewed mapping.",
+    "required_survivor_proposal": "Exact manuscript bytes, prior accepted or candidate generation, and pinned source membership ledger. Interrupted working state is not promised recoverable; preserve available failure evidence separately.",
+    "response_owner": "Surrounding application or orchestration layer, not record decoder.",
+    "response_requirements": "Independently report survivor availability, exception capture, and response compliance. No automatic rollback or continuation is implied."
+  },
+  "reference_contract": {
+    "identity_proposal": "Source byte digest plus tokenizer revision, occurrence ordinal and exact coordinate convention define an occurrence reference namespace; do not infer author identity.",
+    "reference_modes": [
+      "VERSION_PINNED_REFERENCE",
+      "CONTINUING_OBJECT_REFERENCE",
+      "INDEPENDENT_SNAPSHOT"
+    ],
+    "mutation_proposal": "Read historical artifacts without mutation; create a new candidate generation and record predecessor digest.",
+    "conflict_response": "Refuse a mismatched base digest or unresolved pinned reference; do not silently substitute latest.",
+    "independence_requirement": "New output must not share mutable state with a preserved input in promised regions.",
+    "retention_limit": "Hashes are not retention proof; record actual availability and verify restoration if recovery is claimed."
+  },
+  "resource_contract": {
+    "resource_limit_status": "PROJECT_LIMITS_REQUIRE_QUALIFICATION",
+    "required_accounting": [
+      "Input byte count",
+      "Retained source segments and occurrences",
+      "Worker memory and export size",
+      "Active worker count",
+      "Lifetime task count and retry count",
+      "Waiting resources and cleanup",
+      "Recursion depth when applicable"
+    ],
+    "exhaustion_proposal": "Stop dependent analysis with explicit disposition and preserved prior generation; no truncated success.",
+    "qualification_limit": "Historical browser source limit does not establish total memory, lifetime work, cross-platform performance or a universal budget."
+  },
+  "qualification_contract": {
+    "required_evidence": [
+      "Source identity and coordinate verification",
+      "Population coverage and conservation",
+      "Exact mapping and inverse reconstruction where promised",
+      "Candidate annotation coverage distinct from accuracy",
+      "Negative controls and failure observations",
+      "Version and environment applicability",
+      "Composition tests separate from isolated tests",
+      "Explicit authorization separate from verification"
+    ],
+    "status_vocabulary": [
+      "NOT_EXAMINED",
+      "UNVERIFIED_REQUIREMENT",
+      "FAILED_REQUIREMENT",
+      "VERIFIED_WITHIN_SCOPE",
+      "NOT_APPLICABLE",
+      "PROVISIONAL_CANDIDATE",
+      "AUTHORIZATION_WITHHELD"
+    ],
+    "promotion_rule": "No passing naming, hash, schema or reconstruction check establishes linguistic correctness, personal identity, consent or production authority."
+  },
+  "migration_contract": {
+    "historical_profile_mapping": [
+      {
+        "historical_identifier": "GP-H",
+        "proposed_identifier": "HYBRID_PROFILE"
+      },
+      {
+        "historical_identifier": "GP-P",
+        "proposed_identifier": "PROSE_PROFILE"
+      },
+      {
+        "historical_identifier": "GP-R",
+        "proposed_identifier": "RESIDUAL_PROFILE"
+      }
+    ],
+    "table_mapping_status": "PROPOSED_NOT_APPLIED",
+    "migration_requirements": [
+      "Inventory every consumer and external identifier",
+      "Classify source literals versus authored names",
+      "Establish explicit bidirectional context-scoped mappings",
+      "Preserve data values, source coordinates and membership",
+      "Verify old-to-new and new-to-old correspondence",
+      "Qualify consumers before removing legacy interfaces"
+    ],
+    "unresolved_work": [
+      "Full JavaScript lexical-scope naming inventory",
+      "Full structured-record and state-value inventory",
+      "Semantic readability review of proposed identifiers",
+      "Consumer enumeration and migration testing",
+      "Actual resource and safe-fall-through qualification"
+    ]
+  }
+}

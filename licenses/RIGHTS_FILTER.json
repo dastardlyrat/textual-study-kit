@@ -535,6 +535,78 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "LICENSE_ROUTING_NOTICE",
       "basis": "Copy of existing MIT license; explicit rights filter governs."
+    },
+    {
+      "file_path": "recovery/representation-contract/mappings/occurrence_membership.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/representation-contract/mappings/span_review_ledger.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/representation-contract/mappings/adjacent_opening_recurrence.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/representation-contract/mappings/boundary_decisions.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/representation-contract/mappings/clause_proxies.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/representation-contract/mappings/construction_cues.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/representation-contract/mappings/quotation_membership.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/representation-contract/mappings/sentence_units.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/representation-contract/CONTRACT_EXTRACT.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/representation-contract/MAPPING_INDEX.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/representation-contract/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
+    },
+    {
+      "file_path": "recovery/representation-contract/LICENSE.txt",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "Recovered procedural extract or generic ordered mapping; no populated corpus included; historical proposal not adopted."
     }
   ],
   "previous_baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f"

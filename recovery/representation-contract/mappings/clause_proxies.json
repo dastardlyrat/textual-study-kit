@@ -1,0 +1,26 @@
+[
+  {
+    "historical_field": "branch",
+    "proposed_field": "profile_identifier"
+  },
+  {
+    "historical_field": "unit",
+    "proposed_field": "sentence_unit_identifier"
+  },
+  {
+    "historical_field": "first_word_id",
+    "proposed_field": "first_word_occurrence_identifier"
+  },
+  {
+    "historical_field": "last_word_id",
+    "proposed_field": "last_word_occurrence_identifier"
+  },
+  {
+    "historical_field": "word_count",
+    "proposed_field": "word_occurrence_count"
+  },
+  {
+    "historical_field": "boundary",
+    "proposed_field": "boundary_marker"
+  }
+]

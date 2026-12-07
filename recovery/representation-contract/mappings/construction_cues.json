@@ -1,0 +1,30 @@
+[
+  {
+    "historical_field": "branch",
+    "proposed_field": "profile_identifier"
+  },
+  {
+    "historical_field": "unit",
+    "proposed_field": "sentence_unit_identifier"
+  },
+  {
+    "historical_field": "word_id",
+    "proposed_field": "word_occurrence_identifier"
+  },
+  {
+    "historical_field": "start_char",
+    "proposed_field": "source_character_start"
+  },
+  {
+    "historical_field": "form",
+    "proposed_field": "surface_word_form"
+  },
+  {
+    "historical_field": "pos_candidate",
+    "proposed_field": "part_of_speech_candidate"
+  },
+  {
+    "historical_field": "status",
+    "proposed_field": "record_status"
+  }
+]

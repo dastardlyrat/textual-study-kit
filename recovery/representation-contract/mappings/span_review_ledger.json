@@ -1,0 +1,58 @@
+[
+  {
+    "historical_field": "id",
+    "proposed_field": "span_record_identifier"
+  },
+  {
+    "historical_field": "page",
+    "proposed_field": "source_page_number"
+  },
+  {
+    "historical_field": "line",
+    "proposed_field": "source_line_number"
+  },
+  {
+    "historical_field": "marker_start",
+    "proposed_field": "marker_character_start"
+  },
+  {
+    "historical_field": "start",
+    "proposed_field": "span_character_start"
+  },
+  {
+    "historical_field": "end",
+    "proposed_field": "span_character_end"
+  },
+  {
+    "historical_field": "embedded",
+    "proposed_field": "embedded_presentation"
+  },
+  {
+    "historical_field": "cut",
+    "proposed_field": "span_termination_reason"
+  },
+  {
+    "historical_field": "text",
+    "proposed_field": "source_span_text"
+  },
+  {
+    "historical_field": "status",
+    "proposed_field": "record_status"
+  },
+  {
+    "historical_field": "reasons",
+    "proposed_field": "classification_reasons"
+  },
+  {
+    "historical_field": "words",
+    "proposed_field": "word_occurrence_count"
+  },
+  {
+    "historical_field": "end_line",
+    "proposed_field": "source_final_line_number"
+  },
+  {
+    "historical_field": "span_sha256",
+    "proposed_field": "source_span_sha256"
+  }
+]

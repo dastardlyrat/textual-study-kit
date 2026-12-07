@@ -1,0 +1,79 @@
+{
+  "record_kind": "RECOVERED_MAPPING_PROPOSALS",
+  "original_inventory_sha256": "9b42575528b691dd39077b3adba803787b9b70041b32a61e4f15bcf14976598a",
+  "mapping_status": "PROPOSED_NOT_APPLIED",
+  "authority_effect": "NO_AUTHORITY_GRANTED",
+  "table_count": 8,
+  "field_count": 64,
+  "table_records": [
+    {
+      "historical_table": "twin_suns_granularity/occurrence_membership.csv",
+      "mapping_file": "mappings/occurrence_membership.json",
+      "field_count": 10,
+      "qualified_record_count": 77378,
+      "qualified_source_byte_count": 5528578
+    },
+    {
+      "historical_table": "twin_suns_granularity/span_review_ledger.csv",
+      "mapping_file": "mappings/span_review_ledger.json",
+      "field_count": 14,
+      "qualified_record_count": 1367,
+      "qualified_source_byte_count": 493274
+    },
+    {
+      "historical_table": "twin_suns_granularity_v03/adjacent_opening_recurrence.csv",
+      "mapping_file": "mappings/adjacent_opening_recurrence.json",
+      "field_count": 7,
+      "qualified_record_count": 492,
+      "qualified_source_byte_count": 34346
+    },
+    {
+      "historical_table": "twin_suns_granularity_v03/boundary_decisions.csv",
+      "mapping_file": "mappings/boundary_decisions.json",
+      "field_count": 5,
+      "qualified_record_count": 6525,
+      "qualified_source_byte_count": 265732
+    },
+    {
+      "historical_table": "twin_suns_granularity_v03/clause_proxies.csv",
+      "mapping_file": "mappings/clause_proxies.json",
+      "field_count": 6,
+      "qualified_record_count": 11664,
+      "qualified_source_byte_count": 451488
+    },
+    {
+      "historical_table": "twin_suns_granularity_v03/construction_cues.csv",
+      "mapping_file": "mappings/construction_cues.json",
+      "field_count": 7,
+      "qualified_record_count": 7640,
+      "qualified_source_byte_count": 559417
+    },
+    {
+      "historical_table": "twin_suns_granularity_v03/quotation_membership.csv",
+      "mapping_file": "mappings/quotation_membership.json",
+      "field_count": 4,
+      "qualified_record_count": 39368,
+      "qualified_source_byte_count": 1302147
+    },
+    {
+      "historical_table": "twin_suns_granularity_v03/sentence_units.csv",
+      "mapping_file": "mappings/sentence_units.json",
+      "field_count": 11,
+      "qualified_record_count": 11536,
+      "qualified_source_byte_count": 1488170
+    }
+  ],
+  "qualification": {
+    "ordinary_python": {
+      "table_count": 8,
+      "field_count": 64,
+      "record_count": 155970
+    },
+    "optimized_python": {
+      "table_count": 8,
+      "field_count": 64,
+      "record_count": 155970
+    },
+    "scope": "Current local streaming header receipt executed directly on original archive CSV streams with pinned expected digests; not on a remote checkout. No migrated table installed, no consumer qualification."
+  }
+}

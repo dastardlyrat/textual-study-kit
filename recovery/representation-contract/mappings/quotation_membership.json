@@ -1,0 +1,18 @@
+[
+  {
+    "historical_field": "word_id",
+    "proposed_field": "word_occurrence_identifier"
+  },
+  {
+    "historical_field": "prose_span_id",
+    "proposed_field": "prose_span_identifier"
+  },
+  {
+    "historical_field": "page",
+    "proposed_field": "source_page_number"
+  },
+  {
+    "historical_field": "quote_cohort",
+    "proposed_field": "quotation_cohort"
+  }
+]

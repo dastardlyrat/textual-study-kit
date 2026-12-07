@@ -1,0 +1,22 @@
+[
+  {
+    "historical_field": "branch",
+    "proposed_field": "profile_identifier"
+  },
+  {
+    "historical_field": "group",
+    "proposed_field": "source_group_identifier"
+  },
+  {
+    "historical_field": "char_offset",
+    "proposed_field": "source_character_offset"
+  },
+  {
+    "historical_field": "punctuation",
+    "proposed_field": "source_punctuation"
+  },
+  {
+    "historical_field": "decision",
+    "proposed_field": "boundary_decision"
+  }
+]
