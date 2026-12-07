@@ -1,0 +1,39 @@
+{
+  "source_sha256": "6ba2b7a95fa0b3e76218292575ad6ac2cc7466781169fa0f1f1f276a7ae1fb24",
+  "archives_verified": 5,
+  "table_projection_count": 8,
+  "table_record_count": 155970,
+  "table_field_count": 64,
+  "structured_member_count": 11,
+  "table_member_count": 22,
+  "javascript_member_count": 7,
+  "positive_control_count": 1,
+  "negative_control_records": [
+    {
+      "control_identifier": "WRONG_DIGEST",
+      "observed_refusal": "SOURCE_DIGEST_MISMATCH"
+    },
+    {
+      "control_identifier": "TARGET_COLLISION",
+      "observed_refusal": "DUPLICATE_TARGET_FIELD"
+    },
+    {
+      "control_identifier": "MISSING_FIELD",
+      "observed_refusal": "SOURCE_FIELD_ORDER_OR_COVERAGE_MISMATCH"
+    },
+    {
+      "control_identifier": "SHORT_TARGET",
+      "observed_refusal": "TARGET_IDENTIFIER_INVALID"
+    },
+    {
+      "control_identifier": "REORDERED_FIELDS",
+      "observed_refusal": "SOURCE_FIELD_ORDER_OR_COVERAGE_MISMATCH"
+    },
+    {
+      "control_identifier": "DUPLICATE_SOURCE",
+      "observed_refusal": "DUPLICATE_SOURCE_FIELD"
+    }
+  ],
+  "qualification_status": "VERIFIED_WITHIN_ISOLATED_SCOPE",
+  "production_status": "PRODUCTION_CLOSED"
+}

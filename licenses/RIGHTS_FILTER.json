@@ -259,6 +259,36 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "LICENSE_ROUTING_NOTICE",
       "basis": "Copy of existing MIT license; repository rights filter and mixed-license scope control."
+    },
+    {
+      "file_path": "instruments/textual-representation-qualification/qualify_representation.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-authorized recovered general procedural code; no corpus or source-specific results included in the grant."
+    },
+    {
+      "file_path": "instruments/textual-representation-qualification/inspect_javascript.cjs",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-authorized recovered general procedural code; no corpus or source-specific results included in the grant."
+    },
+    {
+      "file_path": "instruments/textual-representation-qualification/HISTORICAL_README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Historical qualification or recovery record; not a new permissive grant."
+    },
+    {
+      "file_path": "instruments/textual-representation-qualification/qualification_receipt.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Historical qualification or recovery record; not a new permissive grant."
+    },
+    {
+      "file_path": "instruments/textual-representation-qualification/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Historical qualification or recovery record; not a new permissive grant."
     }
   ],
   "previous_baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f"
