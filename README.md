@@ -1,4 +1,4 @@
-# Textual Study Kit
+# Textual Study Kit - UNDER RECONSTRUCTION WIP
 
 **Preserve the text. Account for its constituents. Describe its expression without inventing its meaning.**
 
