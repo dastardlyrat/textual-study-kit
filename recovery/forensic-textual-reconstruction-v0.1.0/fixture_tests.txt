@@ -1,0 +1,11 @@
+test_marker_ambiguity (test_workflow.Workflow.test_marker_ambiguity) ... ok
+test_round_trip_and_corruption (test_workflow.Workflow.test_round_trip_and_corruption) ... /opt/pyvenv/lib/python3.13/site-packages/textblob/_text.py:510: ResourceWarning: unclosed file <_io.TextIOWrapper name='/opt/pyvenv/lib/python3.13/site-packages/textblob/en/en-lexicon.txt' mode='r' encoding='utf-8'>
+  dict.update(self, (x.split(" ")[:2] for x in _read(self._path) if x.strip()))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_source_refusal (test_workflow.Workflow.test_source_refusal) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.704s
+
+OK

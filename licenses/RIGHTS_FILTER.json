@@ -355,6 +355,42 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
       "basis": "Recovery and qualification record."
+    },
+    {
+      "file_path": "recovery/forensic-textual-reconstruction-v0.1.0/forensic_text.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved generic historical analysis implementation; no populated source corpus included."
+    },
+    {
+      "file_path": "recovery/forensic-textual-reconstruction-v0.1.0/test_workflow.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Generic test code; source-specific fictional literals and protected material excluded from MIT."
+    },
+    {
+      "file_path": "recovery/forensic-textual-reconstruction-v0.1.0/requirements-qualification.txt",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Historical dependency version record, not a grant over third-party dependencies."
+    },
+    {
+      "file_path": "recovery/forensic-textual-reconstruction-v0.1.0/fixture_tests.txt",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Original historical qualification log."
+    },
+    {
+      "file_path": "recovery/forensic-textual-reconstruction-v0.1.0/HISTORICAL_README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Exact historical documentation preserved, including original licensing and intended path context."
+    },
+    {
+      "file_path": "recovery/forensic-textual-reconstruction-v0.1.0/LICENSE.txt",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "Copy of existing MIT license; explicit rights filter governs."
     }
   ],
   "previous_baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f"
