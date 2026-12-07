@@ -289,6 +289,24 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
       "basis": "Historical qualification or recovery record; not a new permissive grant."
+    },
+    {
+      "file_path": "instruments/textual-representation-qualification/standalone.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Standalone generic procedure or accompanying license; no manuscript-derived materials."
+    },
+    {
+      "file_path": "instruments/textual-representation-qualification/test_standalone.py",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Standalone generic procedure or accompanying license; no manuscript-derived materials."
+    },
+    {
+      "file_path": "instruments/textual-representation-qualification/LICENSE.txt",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "Standalone generic procedure or accompanying license; no manuscript-derived materials."
     }
   ],
   "previous_baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f"

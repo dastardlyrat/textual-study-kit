@@ -55,7 +55,7 @@ The complete profile preserves all admitted written and structural material. The
 
 ### Recovered historical research instruments
 
-- [Textual forensic representation qualification](instruments/textual-representation-qualification/README.md): original CSV reversible mapping, structured-data inventory and JavaScript syntax inspection tools. Historical evidence: eight CSV projections, 155,970 data rows, seven JavaScript files and eleven JSON/JSONL members. Fresh isolated header-mapping controls passed; the original corpus suite was not rerun.
+- [Standalone textual forensic representation qualification](instruments/textual-representation-qualification/README.md): original CSV reversible mapping, structured-data inventory and JavaScript syntax inspection tools. Historical evidence: eight CSV projections, 155,970 data rows, seven JavaScript files and eleven JSON/JSONL members. Standalone Python adapter: no private archives or external Python packages for CSV header and JSON inventory operations; 7/7 tests passed in each Python mode. Optional JavaScript inspection requires Node.js and TypeScript. The original corpus suite was not rerun.
 - Recovery is in progress for the substantially earlier forensic reconstruction and lexical compendium implementations. The small textual evidence registration candidate is subordinate and does not supersede those implementations.
 
 ## Released Twin Suns research fingerprints
