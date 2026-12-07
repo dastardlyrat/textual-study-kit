@@ -1,6 +1,6 @@
 {
   "record_kind": "EXPLICIT_RIGHTS_FILTER",
-  "record_date": "2026-12-06",
+  "record_date": "2026-12-07",
   "baseline_commit": "b2aa407e1b84695107a30b8b2b0d227074fc151f",
   "scope": "Explicit file-level rights routing of the listed baseline and identified generated records; the mixed license governs. No unclassified content inherits MIT automatically.",
   "default_disposition": "RIGHTS_UNRESOLVED_WITHHOLD_FROM_PERMISSIVE_GRANT",
@@ -8,36 +8,6 @@
   "restricted_license": "licenses/RESTRICTED-MATERIALS.md",
   "fingerprint_purpose": "PRIVATE_DIRECT_DERIVATIVE_TESTING",
   "files": [
-    {
-      "file_path": "GETTING_STARTED.md",
-      "baseline_git_blob": "8943f92de9b21a0a61ad4ceafba75c5e817f2365",
-      "rights_disposition": "MIT_PROCEDURE",
-      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
-    },
-    {
-      "file_path": "LICENSE.md",
-      "baseline_git_blob": "e6c7bc69805746d183bae9c69de9a1a8b1922eaf",
-      "rights_disposition": "LICENSE_ROUTING_NOTICE",
-      "basis": "Superseded by the current mixed-license index; historical license is retained."
-    },
-    {
-      "file_path": "METHODOLOGY.md",
-      "baseline_git_blob": "402706e49c3f41fdd7cad88ba4f9b39a629ea44c",
-      "rights_disposition": "MIT_PROCEDURE",
-      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
-    },
-    {
-      "file_path": "README.md",
-      "baseline_git_blob": "6de18344ddacc6873be88dc3a552686e4c728390",
-      "rights_disposition": "MIT_PROCEDURE",
-      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
-    },
-    {
-      "file_path": "RELEASE_MANIFEST.sha256",
-      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
-      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
-      "basis": "Generated integrity record; not a procedure grant."
-    },
     {
       "file_path": "classification-registries/analytical-states.json",
       "baseline_git_blob": "7d87f243fe966af8c099c99248eea735113a3e74",
@@ -93,10 +63,22 @@
       "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
     },
     {
+      "file_path": "GETTING_STARTED.md",
+      "baseline_git_blob": "8943f92de9b21a0a61ad4ceafba75c5e817f2365",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
       "file_path": "granularity-profiles/profile-definitions.json",
       "baseline_git_blob": "132f7ace8bae3783911a782bbb44b5bbd583776c",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "LICENSE.md",
+      "baseline_git_blob": "e6c7bc69805746d183bae9c69de9a1a8b1922eaf",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "Superseded by the current mixed-license index; historical license is retained."
     },
     {
       "file_path": "licenses/MIT.txt",
@@ -123,6 +105,36 @@
       "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
     },
     {
+      "file_path": "METHODOLOGY.md",
+      "baseline_git_blob": "402706e49c3f41fdd7cad88ba4f9b39a629ea44c",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "published-fingerprints/twin-suns/dual-granularity-v0.3.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESTRICTED_STUDY_MATERIAL",
+      "basis": "Owner-authorized public distribution 2026-12-07; private direct-derivative testing; all rights reserved except express redistribution terms; no MIT grant."
+    },
+    {
+      "file_path": "published-fingerprints/twin-suns/forensic-textual-fingerprint-v0.1.0.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESTRICTED_STUDY_MATERIAL",
+      "basis": "Owner-authorized public distribution 2026-12-07; private direct-derivative testing; all rights reserved except express redistribution terms; no MIT grant."
+    },
+    {
+      "file_path": "published-fingerprints/twin-suns/LICENSE.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "Copy of the existing restricted license accompanying the explicitly released Twin Suns records."
+    },
+    {
+      "file_path": "published-fingerprints/twin-suns/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESTRICTED_STUDY_MATERIAL",
+      "basis": "Owner-authorized public distribution 2026-12-07; private direct-derivative testing; all rights reserved except express redistribution terms; no MIT grant."
+    },
+    {
       "file_path": "qualification/EDITORIAL_REVIEW_20261206.md",
       "baseline_git_blob": "da5275d8e6287dfdb20537e4b9a94d7980a9cd9d",
       "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
@@ -135,16 +147,28 @@
       "basis": "No permissive grant inferred; owner-directed restricted license applies to expressly released owner-controlled material."
     },
     {
+      "file_path": "qualification/REVIEW_CHECKLIST.md",
+      "baseline_git_blob": "0a01c673b125be2bc94d20c0b99657c6c05beb8a",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
       "file_path": "qualification/REVIEWED_BASELINE.json",
       "baseline_git_blob": "d169cae6cefcb9d7950fd1200ba9dda1a09bed8a",
       "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
       "basis": "No permissive grant inferred; owner-directed restricted license applies to expressly released owner-controlled material."
     },
     {
-      "file_path": "qualification/REVIEW_CHECKLIST.md",
-      "baseline_git_blob": "0a01c673b125be2bc94d20c0b99657c6c05beb8a",
+      "file_path": "README.md",
+      "baseline_git_blob": "6de18344ddacc6873be88dc3a552686e4c728390",
       "rights_disposition": "MIT_PROCEDURE",
       "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
+    },
+    {
+      "file_path": "RELEASE_MANIFEST.sha256",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Generated integrity record; not a procedure grant."
     },
     {
       "file_path": "study-worksheets/construction-ledger.csv",
@@ -183,14 +207,14 @@
       "basis": "Owner-controlled general procedure, generic template, code or explanatory material; any protected source excerpts, third-party material and populated proprietary fingerprint data are outside the grant."
     },
     {
-      "file_path": "synthetic-examples/WORKED_STUDY.md",
-      "baseline_git_blob": "3b8dcba610d98c9f3f7961039a5a85d4b1cd09d0",
+      "file_path": "synthetic-examples/source-passage.txt",
+      "baseline_git_blob": "878ce0e5fbb66195715fb6b03c23e7d3656a8430",
       "rights_disposition": "RESTRICTED_STUDY_MATERIAL",
       "basis": "Source passage and source-specific worked study; no MIT grant."
     },
     {
-      "file_path": "synthetic-examples/source-passage.txt",
-      "baseline_git_blob": "878ce0e5fbb66195715fb6b03c23e7d3656a8430",
+      "file_path": "synthetic-examples/WORKED_STUDY.md",
+      "baseline_git_blob": "3b8dcba610d98c9f3f7961039a5a85d4b1cd09d0",
       "rights_disposition": "RESTRICTED_STUDY_MATERIAL",
       "basis": "Source passage and source-specific worked study; no MIT grant."
     }

@@ -1,0 +1,2253 @@
+{
+  "schema": "dual-granularity/0.3",
+  "source_sha256": "6ba2b7a95fa0b3e76218292575ad6ac2cc7466781169fa0f1f1f276a7ae1fb24",
+  "inputs_sha256": {
+    "Twin-Suns-Symbols(1).md": "6ba2b7a95fa0b3e76218292575ad6ac2cc7466781169fa0f1f1f276a7ae1fb24",
+    "twin_suns_forensics/results/corpus.sqlite": "ecf5167be877a3d4cf000218c6b91eda7d805b4a70916840cad3bb191348f33c",
+    "twin_suns_granularity/occurrence_membership.csv": "4c38495fe307706b555c9f0eaf7ba5f3c09c548f229752ce359e950338190627",
+    "twin_suns_granularity/span_review_ledger.csv": "1ed1127ea2d060cdbc5c89c1f7fd55d291ba341fed0cef74e8f6704c46925e65",
+    "twin_suns_granularity/granularity_profiles.json": "5ea3fff7bda971bc1e65d512bd0424cee762d48cba0d5c513d53576ba7e46eff"
+  },
+  "authority_effect": "NONE",
+  "prose_status": "PROVISIONAL_UNADJUDICATED",
+  "profiles": {
+    "GP-H": {
+      "words": 77378,
+      "source_groups": 6342,
+      "sentence_candidates": {
+        "terminated": {
+          "count": 3806,
+          "mean": 13.91435,
+          "median": 12.0,
+          "p90": 26,
+          "max": 147
+        },
+        "unterminated": {
+          "count": 5100,
+          "mean": 4.78824,
+          "median": 4.0,
+          "p90": 9,
+          "max": 223
+        },
+        "terminator_counts": {
+          "?": 160,
+          ".": 3633,
+          "!": 13
+        }
+      },
+      "clause_punctuation_units": {
+        "count": 8983,
+        "mean": 8.61383,
+        "median": 6,
+        "p90": 19,
+        "max": 223
+      },
+      "cue_counts": {
+        "and": 1916,
+        "else": 61,
+        "after": 38,
+        "that": 464,
+        "or": 213,
+        "while": 40,
+        "before": 91,
+        "though": 66,
+        "but": 345,
+        "unless": 13,
+        "which": 120,
+        "as": 223,
+        "if": 392,
+        "then": 858,
+        "when": 40,
+        "who": 73,
+        "because": 12,
+        "since": 20,
+        "whether": 14,
+        "whose": 4,
+        "until": 17
+      },
+      "adjacent_unit_pairs": 2564,
+      "prefix_eligible": {
+        "1": 2564,
+        "2": 2474,
+        "3": 2287
+      },
+      "prefix_matches": {
+        "1": 233,
+        "2": 47,
+        "3": 14
+      },
+      "repeated_complete_or_tail_sequences_ge3": {
+        "distinct_repeated": 788,
+        "participating_units": 2392,
+        "top": [
+          [
+            [
+              "stay",
+              "on",
+              "prompt"
+            ],
+            51
+          ],
+          [
+            [
+              "prompt",
+              "with",
+              "the",
+              "following",
+              "questions"
+            ],
+            38
+          ],
+          [
+            [
+              "mind",
+              "ability",
+              "check"
+            ],
+            13
+          ],
+          [
+            [
+              "return",
+              "to",
+              "prompt",
+              "the",
+              "people",
+              "of",
+              "elwaer"
+            ],
+            13
+          ],
+          [
+            [
+              "return",
+              "to",
+              "prompt",
+              "the",
+              "town",
+              "guards"
+            ],
+            13
+          ],
+          [
+            [
+              "return",
+              "to",
+              "prompt",
+              "rabina"
+            ],
+            13
+          ],
+          [
+            [
+              "the",
+              "keep",
+              "at",
+              "water's",
+              "edge"
+            ],
+            13
+          ],
+          [
+            [
+              "the",
+              "entrance",
+              "to",
+              "the",
+              "monastery"
+            ],
+            11
+          ],
+          [
+            [
+              "award",
+              "the",
+              "player",
+              "legendary",
+              "feat",
+              "points"
+            ],
+            11
+          ],
+          [
+            [
+              "search",
+              "skill",
+              "check"
+            ],
+            11
+          ],
+          [
+            [
+              "robbing",
+              "the",
+              "town"
+            ],
+            10
+          ],
+          [
+            [
+              "searching",
+              "the",
+              "ruins"
+            ],
+            10
+          ],
+          [
+            [
+              "end",
+              "of",
+              "game"
+            ],
+            10
+          ],
+          [
+            [
+              "children",
+              "mortal",
+              "human"
+            ],
+            10
+          ],
+          [
+            [
+              "go",
+              "back",
+              "out",
+              "into",
+              "the",
+              "hallway"
+            ],
+            10
+          ]
+        ]
+      },
+      "top_openings": [
+        [
+          2,
+          [
+            "return",
+            "to"
+          ],
+          114
+        ],
+        [
+          3,
+          [
+            "return",
+            "to",
+            "prompt"
+          ],
+          104
+        ],
+        [
+          2,
+          [
+            "and",
+            "then"
+          ],
+          102
+        ],
+        [
+          2,
+          [
+            "add",
+            "mark"
+          ],
+          90
+        ],
+        [
+          2,
+          [
+            "it",
+            "is"
+          ],
+          83
+        ],
+        [
+          2,
+          [
+            "there",
+            "is"
+          ],
+          79
+        ],
+        [
+          2,
+          [
+            "has",
+            "learned"
+          ],
+          76
+        ],
+        [
+          3,
+          [
+            "has",
+            "learned",
+            "about"
+          ],
+          74
+        ],
+        [
+          2,
+          [
+            "go",
+            "back"
+          ],
+          73
+        ],
+        [
+          2,
+          [
+            "if",
+            "the"
+          ],
+          70
+        ],
+        [
+          2,
+          [
+            "you",
+            "are"
+          ],
+          64
+        ],
+        [
+          3,
+          [
+            "if",
+            "the",
+            "player"
+          ],
+          63
+        ],
+        [
+          2,
+          [
+            "the",
+            "keep"
+          ],
+          54
+        ],
+        [
+          2,
+          [
+            "stay",
+            "on"
+          ],
+          51
+        ],
+        [
+          3,
+          [
+            "stay",
+            "on",
+            "prompt"
+          ],
+          51
+        ],
+        [
+          2,
+          [
+            "the",
+            "people"
+          ],
+          48
+        ],
+        [
+          2,
+          [
+            "has",
+            "transpired"
+          ],
+          47
+        ],
+        [
+          3,
+          [
+            "there",
+            "is",
+            "a"
+          ],
+          45
+        ],
+        [
+          2,
+          [
+            "lor",
+            "hev"
+          ],
+          41
+        ],
+        [
+          2,
+          [
+            "the",
+            "player"
+          ],
+          41
+        ],
+        [
+          2,
+          [
+            "prompt",
+            "with"
+          ],
+          40
+        ],
+        [
+          3,
+          [
+            "prompt",
+            "with",
+            "the"
+          ],
+          40
+        ],
+        [
+          2,
+          [
+            "has",
+            "acquired"
+          ],
+          40
+        ],
+        [
+          3,
+          [
+            "has",
+            "acquired",
+            "the"
+          ],
+          40
+        ],
+        [
+          2,
+          [
+            "you",
+            "have"
+          ],
+          38
+        ],
+        [
+          2,
+          [
+            "if",
+            "has"
+          ],
+          38
+        ],
+        [
+          2,
+          [
+            "there",
+            "are"
+          ],
+          37
+        ],
+        [
+          2,
+          [
+            "success",
+            "then"
+          ],
+          37
+        ],
+        [
+          2,
+          [
+            "failure",
+            "then"
+          ],
+          36
+        ],
+        [
+          2,
+          [
+            "the",
+            "stranger"
+          ],
+          35
+        ]
+      ],
+      "ngrams_within_source_groups": {
+        "2": [
+          [
+            [
+              "it",
+              "is"
+            ],
+            331
+          ],
+          [
+            [
+              "to",
+              "the"
+            ],
+            310
+          ],
+          [
+            [
+              "of",
+              "the"
+            ],
+            270
+          ],
+          [
+            [
+              "you",
+              "are"
+            ],
+            265
+          ],
+          [
+            [
+              "in",
+              "the"
+            ],
+            231
+          ],
+          [
+            [
+              "and",
+              "then"
+            ],
+            216
+          ],
+          [
+            [
+              "there",
+              "is"
+            ],
+            186
+          ],
+          [
+            [
+              "is",
+              "a"
+            ],
+            173
+          ],
+          [
+            [
+              "the",
+              "player"
+            ],
+            163
+          ],
+          [
+            [
+              "you",
+              "can"
+            ],
+            155
+          ],
+          [
+            [
+              "at",
+              "the"
+            ],
+            144
+          ],
+          [
+            [
+              "return",
+              "to"
+            ],
+            141
+          ],
+          [
+            [
+              "you",
+              "have"
+            ],
+            139
+          ],
+          [
+            [
+              "to",
+              "prompt"
+            ],
+            123
+          ],
+          [
+            [
+              "then",
+              "the"
+            ],
+            120
+          ],
+          [
+            [
+              "the",
+              "estate"
+            ],
+            118
+          ],
+          [
+            [
+              "learned",
+              "about"
+            ],
+            118
+          ],
+          [
+            [
+              "add",
+              "mark"
+            ],
+            117
+          ],
+          [
+            [
+              "with",
+              "the"
+            ],
+            113
+          ],
+          [
+            [
+              "they",
+              "are"
+            ],
+            112
+          ],
+          [
+            [
+              "has",
+              "transpired"
+            ],
+            111
+          ],
+          [
+            [
+              "and",
+              "the"
+            ],
+            107
+          ],
+          [
+            [
+              "has",
+              "learned"
+            ],
+            105
+          ],
+          [
+            [
+              "on",
+              "the"
+            ],
+            102
+          ],
+          [
+            [
+              "mortal",
+              "human"
+            ],
+            102
+          ]
+        ],
+        "3": [
+          [
+            [
+              "return",
+              "to",
+              "prompt"
+            ],
+            123
+          ],
+          [
+            [
+              "has",
+              "learned",
+              "about"
+            ],
+            99
+          ],
+          [
+            [
+              "there",
+              "is",
+              "a"
+            ],
+            84
+          ],
+          [
+            [
+              "has",
+              "acquired",
+              "the"
+            ],
+            83
+          ],
+          [
+            [
+              "if",
+              "the",
+              "player"
+            ],
+            72
+          ],
+          [
+            [
+              "the",
+              "player",
+              "has"
+            ],
+            59
+          ],
+          [
+            [
+              "stay",
+              "on",
+              "prompt"
+            ],
+            51
+          ],
+          [
+            [
+              "to",
+              "prompt",
+              "the"
+            ],
+            47
+          ],
+          [
+            [
+              "learned",
+              "about",
+              "the"
+            ],
+            44
+          ],
+          [
+            [
+              "and",
+              "then",
+              "the"
+            ],
+            44
+          ],
+          [
+            [
+              "go",
+              "to",
+              "the"
+            ],
+            44
+          ],
+          [
+            [
+              "player",
+              "adds",
+              "the"
+            ],
+            43
+          ],
+          [
+            [
+              "adds",
+              "the",
+              "mark"
+            ],
+            43
+          ],
+          [
+            [
+              "you",
+              "can",
+              "see"
+            ],
+            42
+          ],
+          [
+            [
+              "with",
+              "the",
+              "following"
+            ],
+            41
+          ],
+          [
+            [
+              "prompt",
+              "with",
+              "the"
+            ],
+            40
+          ],
+          [
+            [
+              "the",
+              "following",
+              "questions"
+            ],
+            38
+          ],
+          [
+            [
+              "you",
+              "want",
+              "to"
+            ],
+            38
+          ],
+          [
+            [
+              "or",
+              "greater",
+              "than"
+            ],
+            38
+          ],
+          [
+            [
+              "player",
+              "has",
+              "acquired"
+            ],
+            37
+          ],
+          [
+            [
+              "mortal",
+              "human",
+              "marauder"
+            ],
+            37
+          ],
+          [
+            [
+              "equal",
+              "or",
+              "greater"
+            ],
+            37
+          ],
+          [
+            [
+              "go",
+              "back",
+              "to"
+            ],
+            35
+          ],
+          [
+            [
+              "is",
+              "equal",
+              "or"
+            ],
+            35
+          ],
+          [
+            [
+              "and",
+              "then",
+              "has"
+            ],
+            35
+          ]
+        ]
+      },
+      "pos_candidate_coverage": 66158,
+      "pos_signatures_ge3": {
+        "distinct_repeated": 340,
+        "top": [
+          [
+            [
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP"
+            ],
+            56
+          ],
+          [
+            [
+              "NNP",
+              "IN",
+              "DT",
+              "VBG",
+              "NNS"
+            ],
+            38
+          ],
+          [
+            [
+              "VB",
+              "JJ",
+              "VB"
+            ],
+            30
+          ],
+          [
+            [
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP"
+            ],
+            22
+          ],
+          [
+            [
+              "VB",
+              "NN",
+              "NNP",
+              "NNP"
+            ],
+            22
+          ],
+          [
+            [
+              "VB",
+              "NN",
+              "NNP"
+            ],
+            20
+          ],
+          [
+            [
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP",
+              "NN",
+              "NNP"
+            ],
+            18
+          ],
+          [
+            [
+              "NNP",
+              "NNP",
+              "NNP"
+            ],
+            17
+          ],
+          [
+            [
+              "NNS",
+              "NNP",
+              "NNP"
+            ],
+            17
+          ],
+          [
+            [
+              "VBZ",
+              "VBD",
+              "IN",
+              "NNP"
+            ],
+            16
+          ],
+          [
+            [
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP"
+            ],
+            14
+          ],
+          [
+            [
+              "VB",
+              "NNP",
+              "VB"
+            ],
+            13
+          ],
+          [
+            [
+              "VBZ",
+              "VBD",
+              "IN",
+              "DT",
+              "NNP"
+            ],
+            13
+          ],
+          [
+            [
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP",
+              "NNP"
+            ],
+            12
+          ],
+          [
+            [
+              "NN",
+              "NNP",
+              "NNP"
+            ],
+            10
+          ]
+        ]
+      },
+      "dictionary_rhythm": {
+        "word_status": {
+          "DICT_SINGLE_STRESS": 50779,
+          "DICT_MULTIPLE_STRESS": 22741,
+          "UNRESOLVED": 3858
+        },
+        "unit_status": {
+          "ALL_DICTIONARY_COVERED": 6273,
+          "ALL_SINGLE_STRESS_PATTERN": 1898,
+          "HAS_UNRESOLVED_WORD": 2633
+        },
+        "syllable_min": {
+          "count": 6273,
+          "mean": 10.18205,
+          "median": 7,
+          "p90": 22,
+          "max": 103
+        },
+        "syllable_max": {
+          "count": 6273,
+          "mean": 10.27865,
+          "median": 7,
+          "p90": 23,
+          "max": 106
+        },
+        "single_pattern_syllables": {
+          "count": 1898,
+          "mean": 3.42729,
+          "median": 3.0,
+          "p90": 7,
+          "max": 23
+        }
+      }
+    },
+    "GP-P": {
+      "words": 39368,
+      "source_groups": 1043,
+      "sentence_candidates": {
+        "terminated": {
+          "count": 2588,
+          "mean": 15.06298,
+          "median": 13.0,
+          "p90": 27,
+          "max": 147
+        },
+        "unterminated": {
+          "count": 42,
+          "mean": 9.16667,
+          "median": 8.0,
+          "p90": 15,
+          "max": 24
+        },
+        "terminator_counts": {
+          ".": 2476,
+          "?": 100,
+          "!": 12
+        }
+      },
+      "clause_punctuation_units": {
+        "count": 2681,
+        "mean": 14.68407,
+        "median": 12,
+        "p90": 27,
+        "max": 147
+      },
+      "cue_counts": {
+        "though": 51,
+        "and": 1072,
+        "before": 59,
+        "that": 344,
+        "as": 187,
+        "but": 300,
+        "then": 125,
+        "while": 19,
+        "when": 24,
+        "if": 115,
+        "or": 63,
+        "who": 57,
+        "after": 29,
+        "which": 102,
+        "because": 10,
+        "since": 16,
+        "unless": 7,
+        "else": 12,
+        "whether": 9,
+        "whose": 4,
+        "until": 15
+      },
+      "adjacent_unit_pairs": 1587,
+      "prefix_eligible": {
+        "1": 1587,
+        "2": 1576,
+        "3": 1547
+      },
+      "prefix_matches": {
+        "1": 168,
+        "2": 29,
+        "3": 1
+      },
+      "repeated_complete_or_tail_sequences_ge3": {
+        "distinct_repeated": 73,
+        "participating_units": 171,
+        "top": [
+          [
+            [
+              "normally",
+              "you",
+              "would",
+              "need",
+              "to",
+              "ask",
+              "permission",
+              "to",
+              "carry",
+              "a",
+              "weapon",
+              "where",
+              "it",
+              "is",
+              "goblyn"
+            ],
+            7
+          ],
+          [
+            [
+              "but",
+              "these",
+              "are",
+              "dangerous",
+              "times",
+              "i",
+              "grant",
+              "you",
+              "permission",
+              "to",
+              "carry",
+              "a",
+              "weapon"
+            ],
+            7
+          ],
+          [
+            [
+              "you",
+              "find",
+              "nothing"
+            ],
+            6
+          ],
+          [
+            [
+              "just",
+              "who",
+              "are",
+              "you",
+              "supposed",
+              "to",
+              "be"
+            ],
+            4
+          ],
+          [
+            [
+              "your",
+              "found",
+              "out",
+              "and",
+              "you",
+              "are",
+              "ran",
+              "out",
+              "of",
+              "town"
+            ],
+            4
+          ],
+          [
+            [
+              "the",
+              "doctor",
+              "is",
+              "young",
+              "and",
+              "fit",
+              "and",
+              "upon",
+              "hearing",
+              "of",
+              "the",
+              "situation",
+              "hurries",
+              "to",
+              "jalu's",
+              "house"
+            ],
+            4
+          ],
+          [
+            [
+              "little",
+              "izzy",
+              "is",
+              "really",
+              "sick",
+              "she",
+              "poisoned",
+              "herself",
+              "eating",
+              "something",
+              "it",
+              "doesn't",
+              "look",
+              "good",
+              "maybe",
+              "you",
+              "can",
+              "help"
+            ],
+            3
+          ],
+          [
+            [
+              "moro",
+              "reaches",
+              "into",
+              "his",
+              "bag",
+              "and",
+              "pulls",
+              "out",
+              "an",
+              "elixir",
+              "he",
+              "hands",
+              "it",
+              "over",
+              "gingerly",
+              "and",
+              "bids",
+              "you",
+              "good",
+              "luck"
+            ],
+            3
+          ],
+          [
+            [
+              "you",
+              "make",
+              "your",
+              "way",
+              "through",
+              "the",
+              "house",
+              "to",
+              "the",
+              "bathroom"
+            ],
+            3
+          ],
+          [
+            [
+              "you",
+              "learn",
+              "some",
+              "about",
+              "the",
+              "machine"
+            ],
+            3
+          ],
+          [
+            [
+              "you",
+              "learn",
+              "much",
+              "about",
+              "the",
+              "machine"
+            ],
+            3
+          ],
+          [
+            [
+              "she",
+              "gives",
+              "a",
+              "nasty",
+              "side",
+              "glance"
+            ],
+            2
+          ],
+          [
+            [
+              "so",
+              "which",
+              "will",
+              "it",
+              "be"
+            ],
+            2
+          ],
+          [
+            [
+              "it",
+              "is",
+              "only",
+              "then",
+              "that",
+              "you",
+              "notice",
+              "that",
+              "he",
+              "has",
+              "started",
+              "talking"
+            ],
+            2
+          ],
+          [
+            [
+              "but",
+              "first",
+              "the",
+              "dossiers",
+              "he",
+              "says",
+              "nervously"
+            ],
+            2
+          ]
+        ]
+      },
+      "top_openings": [
+        [
+          2,
+          [
+            "there",
+            "is"
+          ],
+          72
+        ],
+        [
+          2,
+          [
+            "it",
+            "is"
+          ],
+          66
+        ],
+        [
+          2,
+          [
+            "you",
+            "are"
+          ],
+          60
+        ],
+        [
+          3,
+          [
+            "there",
+            "is",
+            "a"
+          ],
+          42
+        ],
+        [
+          2,
+          [
+            "there",
+            "are"
+          ],
+          34
+        ],
+        [
+          2,
+          [
+            "you",
+            "find"
+          ],
+          31
+        ],
+        [
+          2,
+          [
+            "you",
+            "have"
+          ],
+          28
+        ],
+        [
+          2,
+          [
+            "you",
+            "can"
+          ],
+          27
+        ],
+        [
+          2,
+          [
+            "we",
+            "are"
+          ],
+          24
+        ],
+        [
+          2,
+          [
+            "this",
+            "is"
+          ],
+          22
+        ],
+        [
+          2,
+          [
+            "they",
+            "are"
+          ],
+          22
+        ],
+        [
+          2,
+          [
+            "as",
+            "you"
+          ],
+          21
+        ],
+        [
+          2,
+          [
+            "i",
+            "am"
+          ],
+          19
+        ],
+        [
+          2,
+          [
+            "the",
+            "go'ba'dan"
+          ],
+          18
+        ],
+        [
+          2,
+          [
+            "if",
+            "you"
+          ],
+          17
+        ],
+        [
+          2,
+          [
+            "you",
+            "hear"
+          ],
+          17
+        ],
+        [
+          2,
+          [
+            "you",
+            "see"
+          ],
+          17
+        ],
+        [
+          2,
+          [
+            "lor",
+            "hev"
+          ],
+          14
+        ],
+        [
+          2,
+          [
+            "the",
+            "doctor"
+          ],
+          14
+        ],
+        [
+          3,
+          [
+            "you",
+            "can",
+            "see"
+          ],
+          12
+        ],
+        [
+          2,
+          [
+            "in",
+            "the"
+          ],
+          12
+        ],
+        [
+          3,
+          [
+            "as",
+            "you",
+            "approach"
+          ],
+          12
+        ],
+        [
+          3,
+          [
+            "it",
+            "is",
+            "only"
+          ],
+          11
+        ],
+        [
+          2,
+          [
+            "we",
+            "have"
+          ],
+          11
+        ],
+        [
+          2,
+          [
+            "you",
+            "take"
+          ],
+          11
+        ],
+        [
+          3,
+          [
+            "there",
+            "is",
+            "nothing"
+          ],
+          11
+        ],
+        [
+          2,
+          [
+            "we",
+            "will"
+          ],
+          11
+        ],
+        [
+          3,
+          [
+            "you",
+            "find",
+            "a"
+          ],
+          11
+        ],
+        [
+          2,
+          [
+            "so",
+            "you"
+          ],
+          10
+        ],
+        [
+          3,
+          [
+            "you",
+            "are",
+            "not"
+          ],
+          10
+        ]
+      ],
+      "ngrams_within_source_groups": {
+        "2": [
+          [
+            [
+              "it",
+              "is"
+            ],
+            266
+          ],
+          [
+            [
+              "you",
+              "are"
+            ],
+            202
+          ],
+          [
+            [
+              "in",
+              "the"
+            ],
+            165
+          ],
+          [
+            [
+              "of",
+              "the"
+            ],
+            148
+          ],
+          [
+            [
+              "is",
+              "a"
+            ],
+            141
+          ],
+          [
+            [
+              "there",
+              "is"
+            ],
+            138
+          ],
+          [
+            [
+              "you",
+              "can"
+            ],
+            118
+          ],
+          [
+            [
+              "you",
+              "have"
+            ],
+            112
+          ],
+          [
+            [
+              "to",
+              "the"
+            ],
+            110
+          ],
+          [
+            [
+              "they",
+              "are"
+            ],
+            91
+          ],
+          [
+            [
+              "there",
+              "are"
+            ],
+            81
+          ],
+          [
+            [
+              "from",
+              "the"
+            ],
+            76
+          ],
+          [
+            [
+              "to",
+              "be"
+            ],
+            75
+          ],
+          [
+            [
+              "i",
+              "am"
+            ],
+            75
+          ],
+          [
+            [
+              "going",
+              "to"
+            ],
+            73
+          ],
+          [
+            [
+              "on",
+              "the"
+            ],
+            69
+          ],
+          [
+            [
+              "the",
+              "go'ba'dan"
+            ],
+            62
+          ],
+          [
+            [
+              "at",
+              "the"
+            ],
+            58
+          ],
+          [
+            [
+              "with",
+              "a"
+            ],
+            57
+          ],
+          [
+            [
+              "she",
+              "is"
+            ],
+            57
+          ],
+          [
+            [
+              "is",
+              "not"
+            ],
+            55
+          ],
+          [
+            [
+              "if",
+              "you"
+            ],
+            54
+          ],
+          [
+            [
+              "we",
+              "are"
+            ],
+            50
+          ],
+          [
+            [
+              "this",
+              "is"
+            ],
+            49
+          ],
+          [
+            [
+              "you",
+              "will"
+            ],
+            49
+          ]
+        ],
+        "3": [
+          [
+            [
+              "there",
+              "is",
+              "a"
+            ],
+            65
+          ],
+          [
+            [
+              "you",
+              "can",
+              "see"
+            ],
+            38
+          ],
+          [
+            [
+              "you",
+              "are",
+              "not"
+            ],
+            26
+          ],
+          [
+            [
+              "it",
+              "is",
+              "a"
+            ],
+            24
+          ],
+          [
+            [
+              "it",
+              "is",
+              "not"
+            ],
+            22
+          ],
+          [
+            [
+              "are",
+              "going",
+              "to"
+            ],
+            21
+          ],
+          [
+            [
+              "there",
+              "is",
+              "nothing"
+            ],
+            20
+          ],
+          [
+            [
+              "one",
+              "of",
+              "the"
+            ],
+            17
+          ],
+          [
+            [
+              "you",
+              "do",
+              "not"
+            ],
+            17
+          ],
+          [
+            [
+              "but",
+              "it",
+              "is"
+            ],
+            17
+          ],
+          [
+            [
+              "looks",
+              "at",
+              "you"
+            ],
+            16
+          ],
+          [
+            [
+              "and",
+              "it",
+              "is"
+            ],
+            15
+          ],
+          [
+            [
+              "you",
+              "are",
+              "going"
+            ],
+            14
+          ],
+          [
+            [
+              "it",
+              "is",
+              "obvious"
+            ],
+            14
+          ],
+          [
+            [
+              "you",
+              "find",
+              "a"
+            ],
+            14
+          ],
+          [
+            [
+              "permission",
+              "to",
+              "carry"
+            ],
+            14
+          ],
+          [
+            [
+              "to",
+              "carry",
+              "a"
+            ],
+            14
+          ],
+          [
+            [
+              "carry",
+              "a",
+              "weapon"
+            ],
+            14
+          ],
+          [
+            [
+              "it",
+              "is",
+              "only"
+            ],
+            13
+          ],
+          [
+            [
+              "you",
+              "want",
+              "to"
+            ],
+            13
+          ],
+          [
+            [
+              "as",
+              "you",
+              "approach"
+            ],
+            13
+          ],
+          [
+            [
+              "of",
+              "the",
+              "room"
+            ],
+            13
+          ],
+          [
+            [
+              "i",
+              "am",
+              "not"
+            ],
+            12
+          ],
+          [
+            [
+              "you",
+              "have",
+              "no"
+            ],
+            12
+          ],
+          [
+            [
+              "in",
+              "the",
+              "distance"
+            ],
+            12
+          ]
+        ]
+      },
+      "pos_candidate_coverage": 38823,
+      "pos_signatures_ge3": {
+        "distinct_repeated": 82,
+        "top": [
+          [
+            [
+              "RB",
+              "PRP",
+              "MD",
+              "NN",
+              "TO",
+              "VB",
+              "NN",
+              "TO",
+              "VB",
+              "DT",
+              "NN",
+              "WRB",
+              "PRP",
+              "VBZ",
+              "NNP"
+            ],
+            7
+          ],
+          [
+            [
+              "CC",
+              "DT",
+              "VBP",
+              "JJ",
+              "NNS",
+              "PRP",
+              "NN",
+              "PRP",
+              "NN",
+              "TO",
+              "VB",
+              "DT",
+              "NN"
+            ],
+            7
+          ],
+          [
+            [
+              "PRP",
+              "VB",
+              "NN"
+            ],
+            6
+          ],
+          [
+            [
+              "RB",
+              "WP",
+              "VBP",
+              "PRP",
+              "VBN",
+              "TO",
+              "VB"
+            ],
+            4
+          ],
+          [
+            [
+              "PRP$",
+              "VBD",
+              "IN",
+              "CC",
+              "PRP",
+              "VBP",
+              "VBD",
+              "IN",
+              "IN",
+              "NN"
+            ],
+            4
+          ],
+          [
+            [
+              "DT",
+              "NN",
+              "VBZ",
+              "JJ",
+              "CC",
+              "VB",
+              "CC",
+              "IN",
+              "NN",
+              "IN",
+              "DT",
+              "NN",
+              "VBZ",
+              "TO",
+              "NNS",
+              "NNP"
+            ],
+            4
+          ],
+          [
+            [
+              "NNP",
+              "NNP",
+              "VBZ",
+              "RB",
+              "JJ",
+              "PRP",
+              "VBN",
+              "PRP",
+              "VBG",
+              "NN",
+              "PRP",
+              "VBZ",
+              "VB",
+              "JJ",
+              "RB",
+              "PRP",
+              "MD",
+              "VB"
+            ],
+            3
+          ],
+          [
+            [
+              "PRP",
+              "VB",
+              "DT",
+              "JJ",
+              "NN"
+            ],
+            3
+          ],
+          [
+            [
+              "DT",
+              "NN",
+              "VBZ",
+              "JJ"
+            ],
+            3
+          ],
+          [
+            [
+              "NNP",
+              "VBZ",
+              "IN",
+              "PRP$",
+              "NN",
+              "CC",
+              "VBZ",
+              "IN",
+              "DT",
+              "NN",
+              "PRP",
+              "NNS",
+              "PRP",
+              "IN",
+              "RB",
+              "CC",
+              "NNS",
+              "PRP",
+              "JJ",
+              "NN"
+            ],
+            3
+          ],
+          [
+            [
+              "PRP",
+              "VB",
+              "PRP$",
+              "NN",
+              "IN",
+              "DT",
+              "NN",
+              "TO",
+              "DT",
+              "NN"
+            ],
+            3
+          ],
+          [
+            [
+              "PRP",
+              "VB",
+              "DT",
+              "IN",
+              "DT",
+              "NN"
+            ],
+            3
+          ],
+          [
+            [
+              "PRP",
+              "VB",
+              "JJ",
+              "IN",
+              "DT",
+              "NN"
+            ],
+            3
+          ],
+          [
+            [
+              "PRP",
+              "VBZ",
+              "DT",
+              "JJ",
+              "NN",
+              "NN"
+            ],
+            2
+          ],
+          [
+            [
+              "RB",
+              "WDT",
+              "MD",
+              "PRP",
+              "VB"
+            ],
+            2
+          ]
+        ]
+      },
+      "dictionary_rhythm": {
+        "word_status": {
+          "DICT_SINGLE_STRESS": 25675,
+          "DICT_MULTIPLE_STRESS": 12580,
+          "UNRESOLVED": 1113
+        },
+        "unit_status": {
+          "HAS_UNRESOLVED_WORD": 807,
+          "ALL_DICTIONARY_COVERED": 1823,
+          "ALL_SINGLE_STRESS_PATTERN": 91
+        },
+        "syllable_min": {
+          "count": 1823,
+          "mean": 17.44103,
+          "median": 15,
+          "p90": 31,
+          "max": 103
+        },
+        "syllable_max": {
+          "count": 1823,
+          "mean": 17.59572,
+          "median": 15,
+          "p90": 32,
+          "max": 106
+        },
+        "single_pattern_syllables": {
+          "count": 91,
+          "mean": 5.63736,
+          "median": 5,
+          "p90": 9,
+          "max": 20
+        }
+      }
+    }
+  },
+  "boundary_decisions": {
+    "GP-H": {
+      "TERMINATOR_CANDIDATE": 3806,
+      "HELD_ELLIPSIS_CONTINUATION": 73
+    },
+    "GP-P": {
+      "TERMINATOR_CANDIDATE": 2588,
+      "HELD_ELLIPSIS_CONTINUATION": 58
+    }
+  },
+  "validation": {
+    "source_reconstruction": "PASS",
+    "membership_alignment": "PASS",
+    "selected_span_hashes_and_bounds": "PASS",
+    "unit_id_conservation_no_duplicates": "PASS",
+    "clause_proxy_word_conservation": "PASS",
+    "rhythm_word_conservation": "PASS",
+    "inputs_unchanged": "PASS"
+  },
+  "limitations": [
+    "Punctuation candidates, not validated sentences or clauses.",
+    "Abbreviation list and uppercase initial rule are provisional and may hold genuine boundaries.",
+    "No joins across source groups, pages or branching alternatives.",
+    "Repeated openings and POS sequences are not validated rhetorical devices or syntactic parses.",
+    "Dictionary stress is lexical, not performed rhythm or meter.",
+    "GP-P remains a candidate selection; no additional spans admitted.",
+    "GP-H contains frontmatter and mechanical data."
+  ]
+}

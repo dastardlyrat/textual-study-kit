@@ -6,7 +6,7 @@ A modular, engine-independent research kit for examining written expression: voc
 
 Use a text editor, paper or an optional spreadsheet. No analytical engine, artificial intelligence, database, network service or executable code is required.
 
-**Status:** Private development — foundation preview candidate. No public release, production qualification or author-attribution claim is implied.
+**Status:** Public research preview. The manual foundation kit and explicitly admitted Twin Suns fingerprints are available; production qualification and author-attribution capability are not claimed.
 
 ## Two independent study populations
 
@@ -45,6 +45,10 @@ The complete profile preserves all admitted written and structural material. The
 - [Analytical references](documentation/ANALYTICAL_REFERENCES.md)
 - [Worked synthetic study](synthetic-examples/WORKED_STUDY.md)
 - [Qualification checklist](qualification/REVIEW_CHECKLIST.md)
+
+## Released Twin Suns research fingerprints
+
+The original research program includes a full forensic textual fingerprint and a separate dual-granularity analysis of the same manuscript edition. Both are available in the [Twin Suns fingerprint collection](published-fingerprints/twin-suns/README.md), under the restricted private-use and redistribution license, not MIT. The complete profile records 77,378 word occurrences and 5,319 lexical forms; the dual profile separately records a provisional 39,368-word literary selection. These are historical research measurements, not fresh runtime qualification.
 
 ## Research boundaries
 
