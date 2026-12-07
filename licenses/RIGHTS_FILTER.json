@@ -481,6 +481,60 @@
       "baseline_git_blob": "GENERATED_AFTER_BASELINE",
       "rights_disposition": "LICENSE_ROUTING_NOTICE",
       "basis": "Copy of existing MIT license; explicit rights filter governs."
+    },
+    {
+      "file_path": "recovery/dual-granularity/twin_suns_granularity/profile.py",
+      "baseline_git_blob": "9fc181621183586a91cc19dfbd7563d2dd9b30a2",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered procedural code; no grant over private manuscript, populated corpus, source-specific results or other protected material."
+    },
+    {
+      "file_path": "recovery/dual-granularity/twin_suns_granularity_v03/analyze.py",
+      "baseline_git_blob": "8ae745f89bd06222b3e1e6eb26f4ddb6a5c81082",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered procedural code; no grant over private manuscript, populated corpus, source-specific results or other protected material."
+    },
+    {
+      "file_path": "recovery/dual-granularity/twin_suns_granularity_v03/compare.py",
+      "baseline_git_blob": "69704b668cd8fa21f157367cd2e9e854c71fe5a1",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered procedural code; no grant over private manuscript, populated corpus, source-specific results or other protected material."
+    },
+    {
+      "file_path": "recovery/dual-granularity/twin_suns_granularity_v03/register.py",
+      "baseline_git_blob": "5f805d9db4aa749066188f72436bddaa6687d483",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Owner-approved recovered procedural code; no grant over private manuscript, populated corpus, source-specific results or other protected material."
+    },
+    {
+      "file_path": "recovery/dual-granularity/twin_suns_granularity/HISTORICAL_README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Original historical research documentation; private-data disposition preserved."
+    },
+    {
+      "file_path": "recovery/dual-granularity/twin_suns_granularity_v03/HISTORICAL_README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Original historical research documentation; private-data disposition preserved."
+    },
+    {
+      "file_path": "recovery/dual-granularity/README.md",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "MIT_PROCEDURE",
+      "basis": "Procedure and replay documentation, excluding protected materials."
+    },
+    {
+      "file_path": "recovery/dual-granularity/REPLAY_RECEIPT.json",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "RESERVED_EVIDENCE_OR_ADMINISTRATION",
+      "basis": "Fresh verification metadata only."
+    },
+    {
+      "file_path": "recovery/dual-granularity/LICENSE.txt",
+      "baseline_git_blob": "GENERATED_AFTER_BASELINE",
+      "rights_disposition": "LICENSE_ROUTING_NOTICE",
+      "basis": "Copy of existing MIT license; explicit rights filter governs."
     }
   ],
   "previous_baseline_commit": "5742f6c8b5dbaea3bce992105061497dba21b93f"

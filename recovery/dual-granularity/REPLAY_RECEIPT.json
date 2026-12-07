@@ -1,0 +1,48 @@
+{
+  "record_kind": "HISTORICAL_REPLAY_RECEIPT",
+  "record_date": "2026-12-07",
+  "authority_effect": "NONE",
+  "source_identity": "MATCHED_ORIGINAL_SHA256",
+  "archive_checks": {
+    "version_02": "MATCHED_ORIGINAL_SHA256_AND_ZIP_CRC",
+    "version_03": "MATCHED_ORIGINAL_SHA256_AND_ZIP_CRC",
+    "version_03_manifest_members_matched": 13
+  },
+  "execution": {
+    "original_scripts": 4,
+    "successful_scripts": 4,
+    "mode": "ORDINARY_PYTHON",
+    "version_02_regenerated": [
+      "granularity_profiles.json",
+      "occurrence_membership.csv",
+      "prose_candidate_spans.jsonl",
+      "span_review_ledger.csv"
+    ],
+    "version_03_regenerated": [
+      "adjacent_opening_recurrence.csv",
+      "boundary_decisions.csv",
+      "clause_proxies.csv",
+      "comparison.json",
+      "construction_cues.csv",
+      "profiles.json",
+      "quotation_membership.csv",
+      "register_candidates.json",
+      "sentence_units.csv"
+    ],
+    "byte_exact_generated_outputs": 13,
+    "version_02_archived_not_regenerated": [
+      "prose_candidate_projection.txt",
+      "validation.json"
+    ]
+  },
+  "disposition": "HISTORICAL_REPLAY_VERIFIED",
+  "standalone_streaming": "NOT_QUALIFIED",
+  "production": "NOT_ADMITTED",
+  "private_source_and_derived_data": "WITHHELD",
+  "limitations": [
+    "Source-specific scripts and historical SQLite schema remain dependencies.",
+    "Runtime assertions are not a substitute for optimized-mode validation.",
+    "No human adjudication of prose purity or linguistic validity.",
+    "No fresh 250 MB streaming or full general-purpose corpus qualification."
+  ]
+}

@@ -34,3 +34,7 @@ All eight original forensic reconstruction archive members have now been transfe
 ## Recovery tranche 03 continuation — lexical package transfer complete
 
 All fourteen original lexical-compendium archive members now have exact Git blob matches. The original core, registry, worker, browser assets, tests and historical documentation are retained under [lexical-compendium-v0.1.0](lexical-compendium-v0.1.0/README.md). The historical manifest is stored under its archival name. The original navigation patch was preserved but not applied. Fresh local Node.js 22.16.0 tests passed 7/7 (engine and message shim), not real-browser qualification. No new corpus replay or streaming admission. Dual-granularity generic source transfer remains pending.
+
+## Recovery tranche 04 — dual-granularity source transfer and historical replay
+
+All four original v0.2/v0.3 procedural scripts and both historical readmes have exact archived identities. The original source and corpus database were recovered locally and the four scripts rerun in their required layout. Thirteen generated analytical files reproduced byte-for-byte (four v0.2 and nine v0.3); two additional v0.2 historical artifacts were not regenerated. See [dual-granularity recovery](dual-granularity/README.md) and its replay receipt. No private corpus, new fingerprint or derived ledger is staged. Source-specific historical code is not a standalone streaming qualification. Earlier partial-transfer notes above remain historical records.
